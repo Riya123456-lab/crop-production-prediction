@@ -1,0 +1,12 @@
+MYSQL CHECKER - OFFLINE REGRESSION VALIDATION
+Seven tests run using simulated MySQL connections and the real project CSV.
+PASS: connection-only login diagnostic
+PASS: rejected credentials
+PASS: missing database
+PASS: missing table
+PASS: incorrect record count
+PASS: full simulated integration using the real SQL query helpers and Streamlit loader
+PASS: mismatched production records detected
+Result: 7/7 passed.
+No live MySQL server was available. Run check_mysql_integration.py on the
+configured local computer to establish actual integration status.

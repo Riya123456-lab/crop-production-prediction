@@ -1,0 +1,20 @@
+CROP PRODUCTION PROJECT
+GOOGLE COLAB VALIDATION
+
+Project: Predicting Crop Production Based on Agricultural Data
+
+Purpose:
+Code validation, unit testing, static type checking,
+code formatting and linting using Google Colab.
+
+Streamlit Validation Notebook:
+https://colab.research.google.com/drive/1okNPLi4uSR5yVXZnPHc_HA38AhTIgyW8
+
+Validation Results:
+Pytest: 128 tests passed
+MyPy: PASS
+Black: PASS
+Flake8: PASS
+
+Google Colab was used because Windows Application
+Control blocked certain local validation tools.

@@ -1,0 +1,81 @@
+CROP PRODUCTION PROJECT — COMMENT AND REGRESSION VALIDATION
+29 December 2026
+
+Scope
+-----
+All 29 Python files reviewed. Added 157 explanatory comment blocks, including
+comments on controlled dry runs, test fixtures, expected calculations, negative
+cases, source preservation and MySQL resource cleanup. Added 11 comments to
+four accompanying SQL, PowerShell and Windows batch scripts.
+All 785 Python functions/methods have a docstring or an explanatory preceding
+comment. Existing documentation was retained. A source diff confirms that
+every change in the 33 coding/script files is an inserted comment; no source
+lines were removed or replaced. Python AST and executable tokens are unchanged
+(type-ignore directive line numbers shift with the comments).
+
+Fresh validation
+----------------
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+........................................................................ [ 41%]
+.........................sssssss..ssssssssssssss..s.sssss.s............. [ 55%]
+sss.....sss............................................................. [ 69%]
+........................................................................ [ 83%]
+........................................................................ [ 97%]
+.............                                                            [100%]
+483 passed, 34 skipped in 20.58s
+All done! ✨ 🍰 ✨
+29 files would be left unchanged.
+Success: no issues found in 29 source files
+Flake8: PASS (no messages).
+dry_run_data_cleaning: PASS
+data_visualization_dry_run: PASS
+dry_run_eda: PASS
+model_dry_run: PASS
+
+Model verification:
+Python syntax: PASS
+Analytical dataset: PASS
+Required output files: PASS
+Model audit: PASS
+Data split separation: PASS
+Feature selection: PASS
+Three-model comparison: PASS
+Best model selection: PASS
+Prediction records: PASS
+Final test metrics: PASS
+Mathematical baseline: PASS
+Saved model reload: PASS
+Total checks: 12
+Passed checks: 12
+Failed checks: 0
+
+Dashboard CSV-mode AppTest:
+PASS: startup
+PASS: India/Rice/2019–2022 filters
+PASS: reset filters
+PASS: Overview
+PASS: Crop Analysis
+PASS: Geographical Analysis
+PASS: Trend Analysis
+PASS: Advanced Analytics
+PASS: Machine Learning
+PASS: Crop Prediction
+PASS: India/Rice: 100 ha, 3,000 kg/ha — prediction
+Formula: 300.00 t; regression: 301.73 t
+PASS: Reports
+PASS: Data Quality
+All nine pages executed without Streamlit exceptions or errors.
+
+Limitations
+-----------
+Live SQL dry run and 34 live SQL tests were not executed because no live
+MySQL server credentials were configured in this environment. The offline
+MySQL checker tests passed as part of the test suite. The target PC should
+be used for live MySQL and browser-specific verification. Windows scripts
+were checked for comments-only changes, not executed in this environment.
+
+All previously bundled data files, trained model artifacts, numerical output
+files, presentations and historical reports are byte-for-byte preserved.
+Only comments were inserted in source and scripts. This validation report
+is the only new file. Earlier validation reports remain for reference.

@@ -1,0 +1,23 @@
+PASS: Database name
+PASS: Table exists
+Schema: [('area', 'varchar(255)', 'NO', 'PRI', None, ''), ('item', 'varchar(255)', 'NO', 'PRI', None, ''), ('year', 'int', 'NO', 'PRI', None, ''), ('area_harvested', 'double', 'NO', '', None, ''), ('yield', 'double', 'NO', '', None, ''), ('production', 'double', 'NO', '', None, ''), ('productivity_ratio', 'double', 'NO', '', None, '')]
+PASS: Column names and types
+PASS: NOT NULL constraints
+PASS: Composite primary key
+Database records: 44842; cleaned CSV records: 44842
+PASS: Record count
+PASS: No missing values
+PASS: No duplicate keys
+PASS: No blank text
+PASS: Finite numeric values
+PASS: Valid harvested area
+PASS: Nonnegative measurements
+PASS: Productivity ratios
+Distinct areas: 200; crops: 157
+Years: 2019 to 2023
+Zero production: 16; yield discrepancies: 423
+PASS: Zero production retained
+PASS: Yield discrepancies retained
+PASS: Existing SQL/EDA reports and database integrity
+16/16 check groups passed
+ALL INDEPENDENT CHECKS PASSED

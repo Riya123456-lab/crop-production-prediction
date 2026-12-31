@@ -1,0 +1,200 @@
+area,production,area_harvested,weighted_yield,iso_code,mapping_status
+Afghanistan,56260576.05,16385761.0,3433.5040069240604,AFG,ISO resolved; rendering unverified
+Albania,14967845.5,1465249.0,10215.223146373073,ALB,ISO resolved; rendering unverified
+Algeria,124269256.54,21862455.0,5684.140072100778,DZA,ISO resolved; rendering unverified
+Angola,126048302.2,30242357.0,4167.939099455773,AGO,ISO resolved; rendering unverified
+Antigua and Barbuda,49787.68,11718.0,4248.820617852876,ATG,ISO resolved; rendering unverified
+Argentina,827391638.87,188252015.0,4395.127663679988,ARG,ISO resolved; rendering unverified
+Armenia,9771504.3,1097605.0,8902.569048063739,ARM,ISO resolved; rendering unverified
+Australia,464811196.78999996,122338431.0,3799.38824611867,AUS,ISO resolved; rendering unverified
+Austria,51550070.0,5390300.0,9563.488117544479,AUT,ISO resolved; rendering unverified
+Azerbaijan,42194901.12,7239720.0,5828.250418524473,AZE,ISO resolved; rendering unverified
+Bahamas,753943.53,47449.0,15889.555733524416,BHS,ISO resolved; rendering unverified
+Bahrain,197839.81,15287.0,12941.702753973965,BHR,ISO resolved; rendering unverified
+Bangladesh,464948515.97,82442094.0,5639.698040299656,BGD,ISO resolved; rendering unverified
+Barbados,556438.56,25977.0,21420.4319205451,BRB,ISO resolved; rendering unverified
+Belarus,96402460.79,16290809.0,5917.598124807675,BLR,ISO resolved; rendering unverified
+Belgium,71310030.0,2902920.0,24564.931172750195,BEL,ISO resolved; rendering unverified
+Belize,10244345.78,576463.0,17771.03782896734,BLZ,ISO resolved; rendering unverified
+Benin,69291385.12,22157663.0,3127.1973547029756,BEN,ISO resolved; rendering unverified
+Bhutan,1315517.76,273773.0,4805.140609190826,BTN,ISO resolved; rendering unverified
+Bolivia (Plurinational State of),101280129.25,20236371.0,5004.856317864503,BOL,ISO resolved; rendering unverified
+Bosnia and Herzegovina,16208337.84,2610077.0,6209.9079222567,BIH,ISO resolved; rendering unverified
+Botswana,1637887.46,1398118.0,1171.4944375224409,BWA,ISO resolved; rendering unverified
+Brazil,5505432453.31,441477175.0,12470.480389637358,BRA,ISO resolved; rendering unverified
+Brunei Darussalam,118433.56,71216.0,1663.0189844978656,BRN,ISO resolved; rendering unverified
+Bulgaria,68176274.0,15319665.0,4450.245746235312,BGR,ISO resolved; rendering unverified
+Burkina Faso,56778045.61,41969889.0,1352.828109933767,BFA,ISO resolved; rendering unverified
+Burundi,40989995.69,14350954.0,2856.25580640841,BDI,ISO resolved; rendering unverified
+Cabo Verde,413313.4,317668.0,1301.0860395129507,CPV,ISO resolved; rendering unverified
+Cambodia,148837520.28,25498157.0,5837.187381033068,KHM,ISO resolved; rendering unverified
+Cameroon,142809947.06,35598520.0,4011.6821446509575,CMR,ISO resolved; rendering unverified
+Canada,506791127.73,154334278.0,3283.7237086760465,CAN,ISO resolved; rendering unverified
+Central African Republic,18427490.91,10408386.0,1770.4465332088953,CAF,ISO resolved; rendering unverified
+Chad,29380332.21,25822743.0,1137.7696091387347,TCD,ISO resolved; rendering unverified
+Chile,70818989.49,5760519.0,12293.855725499734,CHL,ISO resolved; rendering unverified
+"China, Hong Kong SAR",216006.52,10642.0,20297.549332832175,HKG,ISO resolved; rendering unverified
+"China, Macao SAR",1098.63,645.0,1703.3023255813953,MAC,ISO resolved; rendering unverified
+"China, Taiwan Province of",39059039.14,3419699.0,11421.7769283203,TWN,ISO resolved; rendering unverified
+"China, mainland",9088066896.03,909795405.0,9989.132552312682,CHN,ISO resolved; rendering unverified
+Colombia,331479408.55,22359207.0,14825.186266668581,COL,ISO resolved; rendering unverified
+Comoros,1703901.36,660059.0,2581.4379623639707,COM,ISO resolved; rendering unverified
+Congo,14885736.09,2043567.0,7284.192830477298,COG,ISO resolved; rendering unverified
+Cook Islands,26044.83,7914.0,3290.9818043972705,COK,ISO resolved; rendering unverified
+Costa Rica,59808372.57,2545959.0,23491.490856687007,CRI,ISO resolved; rendering unverified
+Croatia,29462020.0,4061340.0,7254.260908961081,HRV,ISO resolved; rendering unverified
+Cuba,85710037.51,5876953.0,14584.09442954538,CUB,ISO resolved; rendering unverified
+Cyprus,1700556.0,281796.0,6034.705957501171,CYP,ISO resolved; rendering unverified
+Czechia,72071150.0,9844260.0,7321.134346309423,CZE,ISO resolved; rendering unverified
+Côte d'Ivoire,158094649.21,68440535.0,2309.95636153341,CIV,ISO resolved; rendering unverified
+Democratic People's Republic of Korea,59182450.75,13345366.0,4434.681727724815,PRK,ISO resolved; rendering unverified
+Democratic Republic of the Congo,308411264.81,69146897.0,4460.232898231138,COD,ISO resolved; rendering unverified
+Denmark,74774000.0,8214490.0,9102.695359054549,DNK,ISO resolved; rendering unverified
+Djibouti,272255.77,234276.0,1162.1154962522837,DJI,ISO resolved; rendering unverified
+Dominica,644101.4,148741.0,4330.355450077652,DMA,ISO resolved; rendering unverified
+Dominican Republic,73546517.89,5207679.0,14122.705698642332,DOM,ISO resolved; rendering unverified
+Ecuador,119507421.62,10841258.0,11023.390608359288,ECU,ISO resolved; rendering unverified
+Egypt,457288598.92,28759850.0,15900.24283575888,EGY,ISO resolved; rendering unverified
+El Salvador,46026971.9,3432752.0,13408.184424624907,SLV,ISO resolved; rendering unverified
+Equatorial Guinea,1728250.98,477370.0,3620.359427697593,GNQ,ISO resolved; rendering unverified
+Eritrea,2408021.95,3237396.0,743.8144576690648,ERI,ISO resolved; rendering unverified
+Estonia,9327510.0,2509990.0,3716.1542476264844,EST,ISO resolved; rendering unverified
+Eswatini,29674610.28,909959.0,32610.931129864093,SWZ,ISO resolved; rendering unverified
+Ethiopia,218918284.04,76641663.0,2856.3874460813827,ETH,ISO resolved; rendering unverified
+Faroe Islands,7606.5599999999995,500.0,15213.119999999999,FRO,ISO resolved; rendering unverified
+Fiji,9741828.91,350464.0,27796.94607720051,FJI,ISO resolved; rendering unverified
+Finland,23692690.0,5289600.0,4479.108061101028,FIN,ISO resolved; rendering unverified
+France,632603427.0,67757442.0,9336.294410287803,FRA,ISO resolved; rendering unverified
+French Polynesia,555428.92,131548.0,4222.252865874054,PYF,ISO resolved; rendering unverified
+Gabon,9480375.51,1622888.0,5841.669609979247,GAB,ISO resolved; rendering unverified
+Gambia,1164705.27,1148660.0,1013.9686852506399,GMB,ISO resolved; rendering unverified
+Georgia,6988107.03,1871588.0,3733.784908858146,GEO,ISO resolved; rendering unverified
+Germany,473755210.0,41865640.0,11316.086652443388,DEU,ISO resolved; rendering unverified
+Ghana,270402499.04,39460896.0,6852.416606049696,GHA,ISO resolved; rendering unverified
+Greece,62500756.0,10359364.0,6033.261887505835,GRC,ISO resolved; rendering unverified
+Grenada,221349.13,54506.0,4061.0048435034673,GRD,ISO resolved; rendering unverified
+Guatemala,209585188.34,13417319.0,15620.49678777109,GTM,ISO resolved; rendering unverified
+Guinea,65196055.98,31145238.0,2093.291307647095,GIN,ISO resolved; rendering unverified
+Guinea-Bissau,5109266.8,3119139.0,1638.037548182367,GNB,ISO resolved; rendering unverified
+Guyana,14141115.89,1144169.0,12359.28948433317,GUY,ISO resolved; rendering unverified
+Haiti,21958628.8,6179667.0,3553.3676490982443,HTI,ISO resolved; rendering unverified
+Honduras,53266118.1,6306133.0,8446.716569409495,HND,ISO resolved; rendering unverified
+Hungary,96693130.0,17753200.0,5446.518374152265,HUN,ISO resolved; rendering unverified
+Iceland,102256.0,15006.0,6814.340930294549,ISL,ISO resolved; rendering unverified
+India,5968085769.56,1045171163.0,5710.151581707962,IND,ISO resolved; rendering unverified
+Indonesia,2116898786.21,212437628.0,9964.80146262036,IDN,ISO resolved; rendering unverified
+Iran (Islamic Republic of),333300248.55,58934185.0,5655.465474749502,IRN,ISO resolved; rendering unverified
+Iraq,51781552.35,14921457.0,3470.2745415544878,IRQ,ISO resolved; rendering unverified
+Ireland,13999050.0,1554230.0,9007.06459146973,IRL,ISO resolved; rendering unverified
+Israel,18302644.39,1674871.0,10927.793477826053,ISR,ISO resolved; rendering unverified
+Italy,253815400.0,31977960.0,7937.197995119138,ITA,ISO resolved; rendering unverified
+Jamaica,8244375.25,551761.0,14941.931832804421,JAM,ISO resolved; rendering unverified
+Japan,167763612.77,14322749.0,11713.08753438324,JPN,ISO resolved; rendering unverified
+Jordan,12287488.32,890934.0,13791.693122049444,JOR,ISO resolved; rendering unverified
+Kazakhstan,159314004.08,98915527.0,1610.606634891608,KAZ,ISO resolved; rendering unverified
+Kenya,133060770.34,30697825.0,4334.534135235966,KEN,ISO resolved; rendering unverified
+Kiribati,978075.85,160782.0,6083.242216168476,KIR,ISO resolved; rendering unverified
+Kuwait,2155693.53,55983.0,38506.2167086437,KWT,ISO resolved; rendering unverified
+Kyrgyzstan,27172664.56,4761395.0,5706.870478084679,KGZ,ISO resolved; rendering unverified
+Lao People's Democratic Republic,86718287.44,9290491.0,9334.090893581404,LAO,ISO resolved; rendering unverified
+Latvia,19353680.0,4879380.0,3966.4219634461756,LVA,ISO resolved; rendering unverified
+Lebanon,13548078.13,1292945.0,10478.464381702237,LBN,ISO resolved; rendering unverified
+Lesotho,1321519.1,678974.0,1946.347135530963,LSO,ISO resolved; rendering unverified
+Liberia,9585365.6,3540921.0,2707.026109873674,LBR,ISO resolved; rendering unverified
+Libya,10792864.44,3835645.0,2813.8329902793403,LBY,ISO resolved; rendering unverified
+Lithuania,41455000.0,9396030.0,4411.969736154525,LTU,ISO resolved; rendering unverified
+Luxembourg,989150.0,159990.0,6182.57391086943,LUX,ISO resolved; rendering unverified
+Madagascar,72610635.18,16967003.0,4279.520383181402,MDG,ISO resolved; rendering unverified
+Malawi,144643363.98,23630373.0,6121.078324916834,MWI,ISO resolved; rendering unverified
+Malaysia,510936997.58,36989896.0,13812.8800789275,MYS,ISO resolved; rendering unverified
+Maldives,47677.99,16837.0,2831.7390271426025,MDV,ISO resolved; rendering unverified
+Mali,91650774.69,42282427.0,2167.5854768223217,MLI,ISO resolved; rendering unverified
+Malta,51990.0,5220.0,9959.770114942528,MLT,ISO resolved; rendering unverified
+Marshall Islands,215020.44,32568.0,6602.199705232129,MHL,ISO resolved; rendering unverified
+Mauritania,2881014.72,2075037.0,1388.4160716170363,MRT,ISO resolved; rendering unverified
+Mauritius,14054623.81,256825.0,54724.51595444369,MUS,ISO resolved; rendering unverified
+Mexico,701677899.58,77439209.0,9061.01584250428,MEX,ISO resolved; rendering unverified
+Micronesia (Federated States of),561514.59,104712.0,5362.466479486592,FSM,ISO resolved; rendering unverified
+Mongolia,4349822.26,2546311.0,1708.2839684547566,MNG,ISO resolved; rendering unverified
+Montenegro,587026.21,70017.0,8384.052587228816,MNE,ISO resolved; rendering unverified
+Morocco,115378665.31,32668976.0,3531.7502853471747,MAR,ISO resolved; rendering unverified
+Mozambique,84447943.15,34832188.0,2424.422581492727,MOZ,ISO resolved; rendering unverified
+Myanmar,292348039.38,83874790.0,3485.5293155428467,MMR,ISO resolved; rendering unverified
+Namibia,3439161.49,1817881.0,1891.8518263846754,NAM,ISO resolved; rendering unverified
+Nauru,14353.87,1722.0,8335.580720092916,NRU,ISO resolved; rendering unverified
+Nepal,123755072.09,24326128.0,5087.331287987961,NPL,ISO resolved; rendering unverified
+Netherlands (Kingdom of the),103940080.0,2686640.0,38687.75868743114,NLD,ISO resolved; rendering unverified
+New Caledonia,248387.79,82796.0,2999.997463645587,NCL,ISO resolved; rendering unverified
+New Zealand,21111574.4,1275717.0,16548.791307162952,NZL,ISO resolved; rendering unverified
+Nicaragua,51327571.54,5299703.0,9684.990185299062,NIC,ISO resolved; rendering unverified
+Niger,70414713.61,89853248.0,783.6635311168718,NER,ISO resolved; rendering unverified
+Nigeria,1082555581.66,314415576.0,3443.072367572528,NGA,ISO resolved; rendering unverified
+Niue,40116.38,30572.0,1312.1935104016748,NIU,ISO resolved; rendering unverified
+North Macedonia,10339660.58,1673768.0,6177.475360981928,MKD,ISO resolved; rendering unverified
+Norway,8859175.7,1555078.0,5696.93333710592,NOR,ISO resolved; rendering unverified
+Oman,8686509.61,351068.0,24743.097092301206,OMN,ISO resolved; rendering unverified
+Pakistan,795333649.35,110247940.0,7214.045444749353,PAK,ISO resolved; rendering unverified
+Palestine,5242813.64,575302.0,9113.150380148165,PSE,ISO resolved; rendering unverified
+Panama,21495211.17,1746242.0,12309.411393151693,PAN,ISO resolved; rendering unverified
+Papua New Guinea,49600226.5,5872626.0,8446.004649368102,PNG,ISO resolved; rendering unverified
+Paraguay,138049904.02,29997892.0,4601.9868336081745,PRY,ISO resolved; rendering unverified
+Peru,181970564.09,17303506.0,10516.398473812185,PER,ISO resolved; rendering unverified
+Philippines,470661665.35,72881127.0,6457.936158835743,PHL,ISO resolved; rendering unverified
+Poland,341602840.0,49168500.0,6947.595310005389,POL,ISO resolved; rendering unverified
+Portugal,35719466.0,5216862.0,6846.925603935852,PRT,ISO resolved; rendering unverified
+Puerto Rico,1687606.11,114228.0,14774.014339741569,PRI,ISO resolved; rendering unverified
+Qatar,655103.93,28940.0,22636.625086385626,QAT,ISO resolved; rendering unverified
+Republic of Korea,94288459.18,7233005.0,13035.86257440718,KOR,ISO resolved; rendering unverified
+Republic of Moldova,30703948.98,8309410.0,3695.081718196599,MDA,ISO resolved; rendering unverified
+Romania,170306610.0,38597080.0,4412.422131415123,ROU,ISO resolved; rendering unverified
+Russian Federation,1229384471.64,326378294.0,3766.747036308732,RUS,ISO resolved; rendering unverified
+Rwanda,46229543.77,10767843.0,4293.296602671491,RWA,ISO resolved; rendering unverified
+Saint Kitts and Nevis,36707.44,8000.0,4588.43,KNA,ISO resolved; rendering unverified
+Saint Lucia,203653.62,27470.0,7413.673825991991,LCA,ISO resolved; rendering unverified
+Saint Vincent and the Grenadines,461057.74,52825.0,8728.02158069096,VCT,ISO resolved; rendering unverified
+Samoa,696307.42,177132.0,3931.0086263351623,WSM,ISO resolved; rendering unverified
+Sao Tome and Principe,500478.02999999997,231159.0,2165.081307671343,STP,ISO resolved; rendering unverified
+Saudi Arabia,32437796.84,2746502.0,11810.585552094992,SAU,ISO resolved; rendering unverified
+Senegal,56515120.72,19052577.0,2966.2717395132427,SEN,ISO resolved; rendering unverified
+Serbia,83820521.11,13120910.0,6388.316138895854,SRB,ISO resolved; rendering unverified
+Seychelles,57583.22,9817.0,5865.663644697973,SYC,ISO resolved; rendering unverified
+Sierra Leone,25424197.09,7444480.0,3415.174342600155,SLE,ISO resolved; rendering unverified
+Singapore,121454.92,6533.0,18590.987295270166,SGP,ISO resolved; rendering unverified
+Slovakia,32782530.0,5320280.0,6161.805393701084,SVK,ISO resolved; rendering unverified
+Slovenia,5098452.0,719220.0,7088.862934846084,SVN,ISO resolved; rendering unverified
+Solomon Islands,3580956.55,494514.0,7241.365360738017,SLB,ISO resolved; rendering unverified
+Somalia,4651437.17,3103846.0,1498.6043669692376,SOM,ISO resolved; rendering unverified
+South Africa,261317880.93,29940133.0,8728.01336353449,ZAF,ISO resolved; rendering unverified
+South Sudan,20299795.07,11393536.0,1781.6940298428863,SSD,ISO resolved; rendering unverified
+Spain,321708472.0,63223062.0,5088.467116635382,ESP,ISO resolved; rendering unverified
+Sri Lanka,66272275.86,13092210.0,5061.96248456143,LKA,ISO resolved; rendering unverified
+Sudan,114956480.38,101912686.0,1127.9898989219066,SDN,ISO resolved; rendering unverified
+Suriname,2029962.93,315275.0,6438.705669653477,SUR,ISO resolved; rendering unverified
+Sweden,45545690.0,6021570.0,7563.756628254758,SWE,ISO resolved; rendering unverified
+Switzerland,17124285.36,1240624.0,13802.961541933737,CHE,ISO resolved; rendering unverified
+Syrian Arab Republic,51683101.52,21750146.0,2376.218601934902,SYR,ISO resolved; rendering unverified
+Tajikistan,33223197.27,4313037.0,7702.97061444175,TJK,ISO resolved; rendering unverified
+Thailand,995355979.75,109066828.0,9126.111009206208,THA,ISO resolved; rendering unverified
+Timor-Leste,1503063.8,782305.0,1921.327103878922,TLS,ISO resolved; rendering unverified
+Togo,22768532.71,12852575.0,1771.5152574484102,TGO,ISO resolved; rendering unverified
+Tokelau,25381.23,3159.0,8034.577397910732,TKL,ISO resolved; rendering unverified
+Tonga,640842.39,96464.0,6643.332123901145,TON,ISO resolved; rendering unverified
+Trinidad and Tobago,641602.78,171776.0,3735.113054210134,TTO,ISO resolved; rendering unverified
+Tunisia,45036623.7,19149699.0,2351.8188823751225,TUN,ISO resolved; rendering unverified
+Turkmenistan,25775317.45,7608696.0,3387.6129957091202,TKM,ISO resolved; rendering unverified
+Tuvalu,20160.7,13367.0,1508.244183436822,TUV,ISO resolved; rendering unverified
+Türkiye,629589088.44,92735570.0,6789.078758452662,TUR,ISO resolved; rendering unverified
+Uganda,143351101.55,47355160.0,3027.1484997622224,UGA,ISO resolved; rendering unverified
+Ukraine,660563263.22,123750862.0,5337.84777369874,UKR,ISO resolved; rendering unverified
+United Arab Emirates,3613987.0100000002,241317.0,14976.09787126477,ARE,ISO resolved; rendering unverified
+United Kingdom of Great Britain and Northern Ireland,200843387.15,21450354.0,9363.173547159175,GBR,ISO resolved; rendering unverified
+United Republic of Tanzania,208906092.16,75012168.0,2784.962729780054,TZA,ISO resolved; rendering unverified
+United States of America,3516034181.21,490831226.0,7163.428068470118,USA,ISO resolved; rendering unverified
+Uruguay,37375110.52,9772216.0,3824.630004085051,URY,ISO resolved; rendering unverified
+Uzbekistan,154719430.11,16964066.0,9120.421372446912,UZB,ISO resolved; rendering unverified
+Vanuatu,2664499.37,564346.0,4721.3932055866435,VUT,ISO resolved; rendering unverified
+Venezuela (Bolivarian Republic of),55577512.22,7164420.0,7757.433570337864,VEN,ISO resolved; rendering unverified
+Viet Nam,543372684.19,68204597.0,7966.804410412396,VNM,ISO resolved; rendering unverified
+Yemen,15707904.53,5253593.0,2989.935560291785,YEM,ISO resolved; rendering unverified
+Zambia,67269904.18,13733104.0,4898.37579180934,ZMB,ISO resolved; rendering unverified
+Zimbabwe,59514644.81,12852876.0,4630.453511727647,ZWE,ISO resolved; rendering unverified

@@ -1,0 +1,328 @@
+============================================================
+DATA VISUALIZATION VALIDATION
+============================================================
+Started: 2026-11-29 10:03:15
+
+1. REQUIRED FILE VERIFICATION
+PASS: File exists: analytical_crop_data.csv
+PASS: File is not empty: analytical_crop_data.csv
+PASS: File exists: data_visualization.py
+PASS: File is not empty: data_visualization.py
+PASS: File exists: data_visualization_dry_run.py
+PASS: File is not empty: data_visualization_dry_run.py
+PASS: File exists: data_visualization_unittest.py
+PASS: File is not empty: data_visualization_unittest.py
+
+2. ANALYTICAL DATA VERIFICATION
+PASS: 44,242 analytical records
+PASS: 199 geographical areas
+PASS: No missing values
+PASS: No duplicate crop-year-area records
+PASS: No overlapping China aggregate records
+
+3. PYTHON SYNTAX VALIDATION
+------------------------------------------------------------
+PASS: 3. PYTHON SYNTAX VALIDATION
+
+4. BLACK FORMATTING
+------------------------------------------------------------
+All done! ✨ 🍰 ✨
+3 files left unchanged.
+PASS: 4. BLACK FORMATTING
+
+5. MYPY VALIDATION
+------------------------------------------------------------
+Success: no issues found in 3 source files
+PASS: 5. MYPY VALIDATION
+
+6. FLAKE8 VALIDATION
+------------------------------------------------------------
+PASS: 6. FLAKE8 VALIDATION
+
+7. UNIT AND EDGE-CASE TESTING
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.13.17, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project
+plugins: platformdirs-4.14.9
+collecting ... collected 39 items
+
+Data Visualization/data_visualization_unittest.py::test_group_total[False-Wheat] PASSED [  2%]
+Data Visualization/data_visualization_unittest.py::test_group_total[True-Rice] PASSED [  5%]
+Data Visualization/data_visualization_unittest.py::test_average PASSED   [  7%]
+Data Visualization/data_visualization_unittest.py::test_yearly[sum-expected0] PASSED [ 10%]
+Data Visualization/data_visualization_unittest.py::test_yearly[mean-expected1] PASSED [ 12%]
+Data Visualization/data_visualization_unittest.py::test_yearly[min-expected2] PASSED [ 15%]
+Data Visualization/data_visualization_unittest.py::test_yearly[max-expected3] PASSED [ 17%]
+Data Visualization/data_visualization_unittest.py::test_counts PASSED    [ 20%]
+Data Visualization/data_visualization_unittest.py::test_weighted_yield PASSED [ 23%]
+Data Visualization/data_visualization_unittest.py::test_growth PASSED    [ 25%]
+Data Visualization/data_visualization_unittest.py::test_undefined_growth[gap] PASSED [ 28%]
+Data Visualization/data_visualization_unittest.py::test_undefined_growth[zero] PASSED [ 30%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[India-IND] PASSED [ 33%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[Malaysia-MYS] PASSED [ 35%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[Australia-AUS] PASSED [ 38%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[China, mainland-CHN] PASSED [ 41%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[China, Hong Kong SAR-HKG] PASSED [ 43%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[China, Macao SAR-MAC] PASSED [ 46%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[China, Taiwan Province of-TWN] PASSED [ 48%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[T\xfcrkiye-TUR] PASSED [ 51%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[C\xf4te d'Ivoire-CIV] PASSED [ 53%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[United States of America-USA] PASSED [ 56%]
+Data Visualization/data_visualization_unittest.py::test_area_codes[Unknown test area-None] PASSED [ 58%]
+Data Visualization/data_visualization_unittest.py::test_io PASSED        [ 61%]
+Data Visualization/data_visualization_unittest.py::test_missing_file PASSED [ 64%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[empty] PASSED [ 66%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[missing_column] PASSED [ 69%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[duplicate] PASSED [ 71%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[missing_value] PASSED [ 74%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[negative] PASSED [ 76%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[zero_area] PASSED [ 79%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[ratio] PASSED [ 82%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[china] PASSED [ 84%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[infinite] PASSED [ 87%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[fractional_year] PASSED [ 89%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[blank] PASSED [ 92%]
+Data Visualization/data_visualization_unittest.py::test_invalid_input[top_n] PASSED [ 94%]
+Data Visualization/data_visualization_unittest.py::test_all_outputs PASSED [ 97%]
+Data Visualization/data_visualization_unittest.py::test_unmapped_areas PASSED [100%]
+
+============================= 39 passed in 7.63s ==============================
+PASS: 7. UNIT AND EDGE-CASE TESTING
+
+8. DRY-RUN TESTING
+------------------------------------------------------------
+============================================================
+DATA VISUALIZATION DRY RUN
+============================================================
+
+Dummy dataset:
+        area   item  year  ...  yield  production  productivity_ratio
+0      India  Wheat  2020  ...  100.0        10.0                 1.0
+1      India   Rice  2020  ...  200.0        20.0                 1.0
+2   Malaysia  Wheat  2021  ...  300.0        30.0                 1.0
+3   Malaysia   Rice  2021  ...  400.0        40.0                 1.0
+4  Australia  Wheat  2021  ...  500.0        50.0                 1.0
+
+[5 rows x 7 columns]
+PASS: Wheat total production
+PASS: Rice total production
+PASS: Wheat average productivity
+PASS: Rice average productivity
+PASS: 2020 total production
+PASS: 2021 total production
+PASS: Wheat record count
+PASS: Rice record count
+PASS: Bar chart
+PASS: Line chart
+PASS: Scatter chart
+PASS: Boxplot
+PASS: Correlation heatmap
+PASS: Grouped-total wrapper
+PASS: Grouped-average wrapper
+PASS: Yearly-trend wrapper
+PASS: Distribution wrapper
+PASS: Relationship wrapper
+PASS: Outlier wrapper
+PASS: Rice weighted yield
+PASS: Annual growth
+PASS: ISO code: India
+PASS: ISO code: Malaysia
+PASS: ISO code: Australia
+PASS: ISO code: China, mainland
+PASS: Unknown area
+ISO codes resolved: 3/3
+Data visualization completed: C:\Users\User\AppData\Local\Temp\tmpnhwpjtx9
+PASS: png output count
+PASS: annual_production_growth.png
+PASS: area_harvested_vs_production.png
+PASS: comparative_area_trends.png
+PASS: comparative_crop_trends.png
+PASS: correlation_heatmap.png
+PASS: crop_distribution.png
+PASS: geographical_distribution.png
+PASS: production_outliers_boxplot.png
+PASS: reported_vs_calculated_yield.png
+PASS: top_crops_by_harvested_area.png
+PASS: top_crops_by_production.png
+PASS: top_productive_crops.png
+PASS: top_regions_by_production.png
+PASS: top_regions_by_weighted_yield.png
+PASS: yearly_harvested_area.png
+PASS: yearly_production_trend.png
+PASS: yearly_weighted_yield.png
+PASS: yield_vs_production.png
+PASS: html output count
+PASS: world_production_map.html
+PASS: world_weighted_yield_map.html
+PASS: csv output count
+PASS: geographical_mapping_audit.csv
+PASS: Audit ISO codes
+PASS: Audit production total
+PASS: Invalid input rejected
+PASS: Invalid input rejected
+PASS: Invalid input rejected
+PASS: Invalid input rejected
+PASS: Invalid input rejected
+
+============================================================
+ALL DATA VISUALIZATION DRY-RUN TESTS PASSED
+============================================================
+PASS: 8. DRY-RUN TESTING
+
+9. ACTUAL VISUALIZATION EXECUTION
+------------------------------------------------------------
+ISO codes resolved: 199/199
+Data visualization completed: C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\outputs\visualizations
+PASS: 9. ACTUAL VISUALIZATION EXECUTION
+
+10. OUTPUT FILE VERIFICATION
+PASS: 18 PNG charts generated
+PASS: 2 HTML maps generated
+PASS: 1 geographical mapping audit generated
+PASS: All expected PNG filenames
+PASS: All expected HTML filenames
+PASS: Correct mapping audit filename
+
+11. PNG IMAGE INTEGRITY
+PASS: File exists: top_crops_by_production.png
+PASS: File is not empty: top_crops_by_production.png
+PASS: Valid PNG format: top_crops_by_production.png
+PASS: Valid image dimensions: top_crops_by_production.png
+PASS: 300 DPI resolution: top_crops_by_production.png
+PASS: Image integrity: top_crops_by_production.png
+PASS: File exists: top_regions_by_production.png
+PASS: File is not empty: top_regions_by_production.png
+PASS: Valid PNG format: top_regions_by_production.png
+PASS: Valid image dimensions: top_regions_by_production.png
+PASS: 300 DPI resolution: top_regions_by_production.png
+PASS: Image integrity: top_regions_by_production.png
+PASS: File exists: top_crops_by_harvested_area.png
+PASS: File is not empty: top_crops_by_harvested_area.png
+PASS: Valid PNG format: top_crops_by_harvested_area.png
+PASS: Valid image dimensions: top_crops_by_harvested_area.png
+PASS: 300 DPI resolution: top_crops_by_harvested_area.png
+PASS: Image integrity: top_crops_by_harvested_area.png
+PASS: File exists: crop_distribution.png
+PASS: File is not empty: crop_distribution.png
+PASS: Valid PNG format: crop_distribution.png
+PASS: Valid image dimensions: crop_distribution.png
+PASS: 300 DPI resolution: crop_distribution.png
+PASS: Image integrity: crop_distribution.png
+PASS: File exists: geographical_distribution.png
+PASS: File is not empty: geographical_distribution.png
+PASS: Valid PNG format: geographical_distribution.png
+PASS: Valid image dimensions: geographical_distribution.png
+PASS: 300 DPI resolution: geographical_distribution.png
+PASS: Image integrity: geographical_distribution.png
+PASS: File exists: yearly_production_trend.png
+PASS: File is not empty: yearly_production_trend.png
+PASS: Valid PNG format: yearly_production_trend.png
+PASS: Valid image dimensions: yearly_production_trend.png
+PASS: 300 DPI resolution: yearly_production_trend.png
+PASS: Image integrity: yearly_production_trend.png
+PASS: File exists: yearly_harvested_area.png
+PASS: File is not empty: yearly_harvested_area.png
+PASS: Valid PNG format: yearly_harvested_area.png
+PASS: Valid image dimensions: yearly_harvested_area.png
+PASS: 300 DPI resolution: yearly_harvested_area.png
+PASS: Image integrity: yearly_harvested_area.png
+PASS: File exists: area_harvested_vs_production.png
+PASS: File is not empty: area_harvested_vs_production.png
+PASS: Valid PNG format: area_harvested_vs_production.png
+PASS: Valid image dimensions: area_harvested_vs_production.png
+PASS: 300 DPI resolution: area_harvested_vs_production.png
+PASS: Image integrity: area_harvested_vs_production.png
+PASS: File exists: yield_vs_production.png
+PASS: File is not empty: yield_vs_production.png
+PASS: Valid PNG format: yield_vs_production.png
+PASS: Valid image dimensions: yield_vs_production.png
+PASS: 300 DPI resolution: yield_vs_production.png
+PASS: Image integrity: yield_vs_production.png
+PASS: File exists: top_productive_crops.png
+PASS: File is not empty: top_productive_crops.png
+PASS: Valid PNG format: top_productive_crops.png
+PASS: Valid image dimensions: top_productive_crops.png
+PASS: 300 DPI resolution: top_productive_crops.png
+PASS: Image integrity: top_productive_crops.png
+PASS: File exists: top_regions_by_weighted_yield.png
+PASS: File is not empty: top_regions_by_weighted_yield.png
+PASS: Valid PNG format: top_regions_by_weighted_yield.png
+PASS: Valid image dimensions: top_regions_by_weighted_yield.png
+PASS: 300 DPI resolution: top_regions_by_weighted_yield.png
+PASS: Image integrity: top_regions_by_weighted_yield.png
+PASS: File exists: production_outliers_boxplot.png
+PASS: File is not empty: production_outliers_boxplot.png
+PASS: Valid PNG format: production_outliers_boxplot.png
+PASS: Valid image dimensions: production_outliers_boxplot.png
+PASS: 300 DPI resolution: production_outliers_boxplot.png
+PASS: Image integrity: production_outliers_boxplot.png
+PASS: File exists: correlation_heatmap.png
+PASS: File is not empty: correlation_heatmap.png
+PASS: Valid PNG format: correlation_heatmap.png
+PASS: Valid image dimensions: correlation_heatmap.png
+PASS: 300 DPI resolution: correlation_heatmap.png
+PASS: Image integrity: correlation_heatmap.png
+PASS: File exists: yearly_weighted_yield.png
+PASS: File is not empty: yearly_weighted_yield.png
+PASS: Valid PNG format: yearly_weighted_yield.png
+PASS: Valid image dimensions: yearly_weighted_yield.png
+PASS: 300 DPI resolution: yearly_weighted_yield.png
+PASS: Image integrity: yearly_weighted_yield.png
+PASS: File exists: annual_production_growth.png
+PASS: File is not empty: annual_production_growth.png
+PASS: Valid PNG format: annual_production_growth.png
+PASS: Valid image dimensions: annual_production_growth.png
+PASS: 300 DPI resolution: annual_production_growth.png
+PASS: Image integrity: annual_production_growth.png
+PASS: File exists: comparative_crop_trends.png
+PASS: File is not empty: comparative_crop_trends.png
+PASS: Valid PNG format: comparative_crop_trends.png
+PASS: Valid image dimensions: comparative_crop_trends.png
+PASS: 300 DPI resolution: comparative_crop_trends.png
+PASS: Image integrity: comparative_crop_trends.png
+PASS: File exists: comparative_area_trends.png
+PASS: File is not empty: comparative_area_trends.png
+PASS: Valid PNG format: comparative_area_trends.png
+PASS: Valid image dimensions: comparative_area_trends.png
+PASS: 300 DPI resolution: comparative_area_trends.png
+PASS: Image integrity: comparative_area_trends.png
+PASS: File exists: reported_vs_calculated_yield.png
+PASS: File is not empty: reported_vs_calculated_yield.png
+PASS: Valid PNG format: reported_vs_calculated_yield.png
+PASS: Valid image dimensions: reported_vs_calculated_yield.png
+PASS: 300 DPI resolution: reported_vs_calculated_yield.png
+PASS: Image integrity: reported_vs_calculated_yield.png
+
+12. GEOGRAPHICAL MAPPING AUDIT
+PASS: Required mapping audit columns
+PASS: 199 geographical mapping records
+PASS: All ISO codes resolved
+PASS: No duplicate ISO codes
+PASS: No duplicate geographical areas
+PASS: Complete geographical area coverage
+PASS: Valid ISO code format
+PASS: Production totals correct for every area
+PASS: Harvested area totals correct for every area
+PASS: Weighted yield correct for every area
+
+13. INTERACTIVE HTML MAP VERIFICATION
+PASS: File exists: world_production_map.html
+PASS: File is not empty: world_production_map.html
+PASS: Plotly content exists: world_production_map.html
+PASS: Choropleth content exists: world_production_map.html
+PASS: All expected ISO codes present: world_production_map.html
+PASS: File exists: world_weighted_yield_map.html
+PASS: File is not empty: world_weighted_yield_map.html
+PASS: Plotly content exists: world_weighted_yield_map.html
+PASS: Choropleth content exists: world_weighted_yield_map.html
+PASS: All expected ISO codes present: world_weighted_yield_map.html
+
+14. ANALYTICAL DATA PRESERVATION
+PASS: Original analytical dataset unchanged
+
+============================================================
+ALL DATA VISUALIZATION VALIDATION CHECKS PASSED
+============================================================
+Completed: 2026-11-29 10:03:50

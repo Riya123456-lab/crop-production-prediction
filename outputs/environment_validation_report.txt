@@ -1,0 +1,266 @@
+
+=================================================================
+CROP PRODUCTION ENVIRONMENT VALIDATION
+=================================================================
+Started: 2026-11-29 14:38:49
+
+=================================================================
+1. PYTHON VERSION VERIFICATION
+=================================================================
+Python version: 3.11.9
+Python executable: C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe
+PASS: Python 3.11 environment
+
+=================================================================
+2. REQUIRED FILE VERIFICATION
+=================================================================
+PASS: requirements.txt
+File size: 514 bytes
+PASS: random_forest_compressed.pkl
+File size: 69,572,326 bytes
+PASS: model_predictions.csv
+File size: 831,908 bytes
+
+=================================================================
+3. REQUIREMENTS VERIFICATION
+=================================================================
+Requirement already satisfied: numpy==2.4.6 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 2)) (2.4.6)
+Requirement already satisfied: pandas==2.2.3 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 3)) (2.2.3)
+Requirement already satisfied: openpyxl==3.1.5 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 4)) (3.1.5)
+Requirement already satisfied: mysql-connector-python==26.10.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 7)) (26.10.0)
+Requirement already satisfied: scipy==1.16.3 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 10)) (1.16.3)
+Requirement already satisfied: scikit-learn==1.6.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 11)) (1.6.1)
+Requirement already satisfied: joblib==1.6.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 12)) (1.6.0)
+Requirement already satisfied: cloudpickle==3.1.3 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 13)) (3.1.3)
+Requirement already satisfied: matplotlib in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (3.11.2)
+Requirement already satisfied: seaborn in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 17)) (0.13.2)
+Requirement already satisfied: plotly in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 18)) (7.2.0)
+Requirement already satisfied: pycountry in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 19)) (26.2.16)
+Requirement already satisfied: streamlit in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (1.67.0)
+Requirement already satisfied: pytest==9.2.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 25)) (9.2.0)
+Requirement already satisfied: flake8==7.5.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 28)) (7.5.0)
+Requirement already satisfied: mypy==2.4.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 29)) (2.4.1)
+Requirement already satisfied: pandas-stubs in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from -r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 30)) (3.1.0.261029)
+Requirement already satisfied: python-dateutil>=2.8.2 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pandas==2.2.3->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 3)) (4.0.0)
+Requirement already satisfied: pytz>=2020.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pandas==2.2.3->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 3)) (2026.6)
+Requirement already satisfied: tzdata>=2022.7 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pandas==2.2.3->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 3)) (2026.6)
+Requirement already satisfied: et-xmlfile in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from openpyxl==3.1.5->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 4)) (2.0.0)
+Requirement already satisfied: threadpoolctl>=3.1.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from scikit-learn==1.6.1->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 11)) (3.8.0)
+Requirement already satisfied: colorama>=0.4 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pytest==9.2.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 25)) (0.4.6)
+Requirement already satisfied: iniconfig>=2 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pytest==9.2.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 25)) (2.3.1)
+Requirement already satisfied: packaging>=24 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pytest==9.2.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 25)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.6 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pytest==9.2.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 25)) (1.7.0)
+Requirement already satisfied: pygments>=2.15 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from pytest==9.2.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 25)) (2.21.0)
+Requirement already satisfied: mccabe<0.8.0,>=0.7.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from flake8==7.5.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 28)) (0.7.0)
+Requirement already satisfied: pycodestyle<2.16.0,>=2.15.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from flake8==7.5.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 28)) (2.15.0)
+Requirement already satisfied: pyflakes<4.2.0,>=4.1.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from flake8==7.5.0->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 28)) (4.1.0)
+Requirement already satisfied: typing_extensions>=4.6.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from mypy==2.4.1->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 29)) (4.16.0)
+Requirement already satisfied: mypy_extensions>=1.0.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from mypy==2.4.1->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 29)) (1.2.0)
+Requirement already satisfied: pathspec>=1.0.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from mypy==2.4.1->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 29)) (1.1.1)
+Requirement already satisfied: librt>=0.16.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from mypy==2.4.1->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 29)) (0.17.0)
+Requirement already satisfied: ast-serialize<1.0.0,>=0.12.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from mypy==2.4.1->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 29)) (0.13.1)
+Requirement already satisfied: contourpy>=1.0.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from matplotlib->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from matplotlib->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from matplotlib->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (4.69.1)
+Requirement already satisfied: kiwisolver>=1.3.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from matplotlib->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (1.5.1)
+Requirement already satisfied: pillow>=9 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from matplotlib->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (13.0.0)
+Requirement already satisfied: pyparsing>=3 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from matplotlib->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 16)) (3.3.3)
+Requirement already satisfied: narwhals>=1.15.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from plotly->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 18)) (2.29.0)
+Requirement already satisfied: altair!=5.4.0,!=5.4.1,<7,>=5.0.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (6.3.0)
+Requirement already satisfied: click<9,>=7.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (8.5.1)
+Requirement already satisfied: pydeck<1,>=0.8.0b4 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (0.9.3)
+Requirement already satisfied: protobuf<8,>=5.26.1 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (7.36.2)
+Requirement already satisfied: pyarrow!=25.0.0,<27,>=12.0.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (26.0.1)
+Requirement already satisfied: requests<3,>=2.27 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (2.34.2)
+Requirement already satisfied: starlette<2,>=0.46.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (1.10.0)
+Requirement already satisfied: uvicorn<1,>=0.30.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (0.55.0)
+Requirement already satisfied: anyio<5,>=4.0.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (4.16.0)
+Requirement already satisfied: python-multipart<1,>=0.0.10 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (0.0.34)
+Requirement already satisfied: websockets<18,>=12.0.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (17.4)
+Requirement already satisfied: itsdangerous<3,>=2.1.2 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (2.2.0)
+Requirement already satisfied: watchdog<8,>=2.1.5 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (7.1.1)
+Requirement already satisfied: jinja2 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (3.1.6)
+Requirement already satisfied: jsonschema>=3.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (4.26.0)
+Requirement already satisfied: idna>=2.8 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from anyio<5,>=4.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (3.20)
+Requirement already satisfied: charset_normalizer<4,>=2 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from requests<3,>=2.27->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (3.5.3)
+Requirement already satisfied: urllib3<3,>=1.26 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from requests<3,>=2.27->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from requests<3,>=2.27->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (2026.11.20)
+Requirement already satisfied: h11>=0.8 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from uvicorn<1,>=0.30.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (0.16.0)
+Requirement already satisfied: MarkupSafe>=2.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (3.0.4)
+Requirement already satisfied: attrs>=22.2.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (26.1.0)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (2025.9.1)
+Requirement already satisfied: referencing>=0.28.4 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (0.37.0)
+Requirement already satisfied: rpds-py>=0.25.0 in c:\users\user\appdata\local\programs\python\python311\lib\site-packages (from jsonschema>=3.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit->-r C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\requirements.txt (line 22)) (2026.9.1)
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe -m pip install --upgrade pip
+PASS: Requirements resolution
+
+=================================================================
+4. DEPENDENCY COMPATIBILITY
+=================================================================
+No broken requirements found.
+PASS: Dependency compatibility
+
+=================================================================
+5. LIBRARY IMPORT VERIFICATION
+=================================================================
+numpy: 2.4.6
+PASS: numpy import
+pandas: 2.2.3
+PASS: pandas import
+openpyxl: 3.1.5
+PASS: openpyxl import
+scipy: 1.16.3
+PASS: scipy import
+scikit-learn: 1.6.1
+PASS: scikit-learn import
+joblib: 1.6.0
+PASS: joblib import
+cloudpickle: 3.1.3
+PASS: cloudpickle import
+matplotlib: 3.11.2
+PASS: matplotlib import
+seaborn: 0.13.2
+PASS: seaborn import
+plotly: 7.2.0
+PASS: plotly import
+pycountry: 26.2.16
+PASS: pycountry import
+streamlit: 1.67.0
+PASS: streamlit import
+mysql-connector-python: 26.10.0
+PASS: mysql-connector-python import
+pytest: 9.2.0
+PASS: pytest import
+flake8: 7.5.0
+PASS: flake8 import
+
+=================================================================
+6. PACKAGE VERSION VERIFICATION
+=================================================================
+numpy: Expected=2.4.6, Installed=2.4.6
+PASS: numpy version
+pandas: Expected=2.2.3, Installed=2.2.3
+PASS: pandas version
+openpyxl: Expected=3.1.5, Installed=3.1.5
+PASS: openpyxl version
+scipy: Expected=1.16.3, Installed=1.16.3
+PASS: scipy version
+scikit-learn: Expected=1.6.1, Installed=1.6.1
+PASS: scikit-learn version
+joblib: Expected=1.6.0, Installed=1.6.0
+PASS: joblib version
+cloudpickle: Expected=3.1.3, Installed=3.1.3
+PASS: cloudpickle version
+mysql-connector-python: Expected=26.10.0, Installed=26.10.0
+PASS: mysql-connector-python version
+pytest: Expected=9.2.0, Installed=9.2.0
+PASS: pytest version
+flake8: Expected=7.5.0, Installed=7.5.0
+PASS: flake8 version
+mypy: Expected=2.4.1, Installed=2.4.1
+PASS: mypy version
+
+=================================================================
+7. CODE QUALITY TOOL VERIFICATION
+=================================================================
+Black environment: Python 3.13
+python -m black, 26.10.1 (compiled: yes)
+Python (CPython) 3.13.17
+PASS: Black execution
+Black version verified
+PASS: Black version
+
+MyPy environment: Python 3.11
+mypy 2.4.1 (compiled: yes)
+PASS: MyPy execution
+
+Flake8 environment: Python 3.11
+7.5.0 (mccabe: 0.7.0, pycodestyle: 2.15.0, pyflakes: 4.1.0) CPython 3.11.9 on
+Windows
+PASS: Flake8 execution
+
+Pytest environment: Python 3.11
+pytest 9.2.0
+PASS: Pytest execution
+
+=================================================================
+8. MYSQL CONNECTOR VERIFICATION
+=================================================================
+MySQL Connector: 26.10.0
+PASS: MySQL Connector
+NOTE: MySQL server connectivity requires separate validation.
+
+=================================================================
+9. MACHINE LEARNING MODEL VERIFICATION
+=================================================================
+Model type: Pipeline
+Model size: 69.57 MB
+PASS: Compressed model loading
+Test records: 8,849
+PASS: Expected test record count
+Model features: ['area', 'item', 'year', 'area_harvested', 'yield']
+PASS: Prediction shape consistency
+PASS: Finite prediction values
+Maximum prediction difference: 0.000000014901
+PASS: Local prediction consistency
+
+=================================================================
+10. FINAL ENVIRONMENT VALIDATION SUMMARY
+=================================================================
+PASS: Python 3.11 environment
+PASS: requirements.txt
+PASS: random_forest_compressed.pkl
+PASS: model_predictions.csv
+PASS: Requirements resolution
+PASS: Dependency compatibility
+PASS: numpy import
+PASS: pandas import
+PASS: openpyxl import
+PASS: scipy import
+PASS: scikit-learn import
+PASS: joblib import
+PASS: cloudpickle import
+PASS: matplotlib import
+PASS: seaborn import
+PASS: plotly import
+PASS: pycountry import
+PASS: streamlit import
+PASS: mysql-connector-python import
+PASS: pytest import
+PASS: flake8 import
+PASS: numpy version
+PASS: pandas version
+PASS: openpyxl version
+PASS: scipy version
+PASS: scikit-learn version
+PASS: joblib version
+PASS: cloudpickle version
+PASS: mysql-connector-python version
+PASS: pytest version
+PASS: flake8 version
+PASS: mypy version
+PASS: Black execution
+PASS: Black version
+PASS: MyPy execution
+PASS: Flake8 execution
+PASS: Pytest execution
+PASS: MySQL Connector
+PASS: Compressed model loading
+PASS: Expected test record count
+PASS: Prediction shape consistency
+PASS: Finite prediction values
+PASS: Local prediction consistency
+
+-----------------------------------------------------------------
+Total checks: 43
+Passed checks: 43
+Failed checks: 0
+Success percentage: 100.00%
+
+=================================================================
+ALL ENVIRONMENT VALIDATION CHECKS PASSED
+=================================================================
+Completed: 2026-11-29 14:38:58
+
+Validation report: C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\outputs\environment_validation_report.txt

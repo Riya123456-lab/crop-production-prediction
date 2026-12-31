@@ -1,0 +1,37 @@
+CROP PRODUCTION PROJECT - FRESH VALIDATION
+26 December 2026
+Environment: Python 3.12.16, pandas 2.2.3, NumPy 2.3.5,
+scikit-learn 1.6.1, joblib 1.5.3, Streamlit 1.69.0.
+Original trained model preserved.
+
+PASS - dependency resolution using pinned runtime requirements (pip dry-run).
+PASS - Python syntax compilation.
+PASS - changed Python source: Black formatting and Flake8 (88-char limit).
+PASS - raw Excel cleaning reproduced 44,842 cleaned observations.
+PASS - analytical preparation reproduced 44,242 observations, matching the supplied CSV.
+PASS - EDA regeneration and independent report checks: 47/47.
+PASS - regenerated static visualizations: 20 PNGs, 2 interactive HTML maps, 1 mapping audit.
+PASS - 199/199 area names resolved to distinct ISO codes.
+PASS - selected Random Forest reload and all 8,849 test predictions reproduced
+       (maximum absolute difference vs saved predictions 1.49e-8 tonnes).
+PASS - held-out model and formula metrics recomputed.
+PASS - default model verification: 12/12 checks.
+PASS - unit test suite: 476 passed, 34 skipped (live MySQL integration tests).
+PASS - Streamlit CLI server startup: /_stcore/health returned ok.
+PASS - headless dashboard startup and all nine pages, without app errors/exceptions.
+PASS - India / Rice / 2019–2022: 4 rows and 762,661,000 tonnes.
+PASS - reset restored 44,242 records and full period.
+PASS - crop prediction: India/Rice, 100 ha, 3,000 kg/ha, 2023:
+       standard formula 300.00 tonnes; Random Forest 301.73 tonnes.
+
+NOT VERIFIED HERE:
+- Live MySQL server connection, SQL execution, and the 34 live integration tests.
+  Historical MySQL reports were supplied; do not treat them as a fresh live run.
+- Browser/Windows installation, map rendering and physical report downloads on user's computer.
+- External environmental/policy explanations for anomalies; these features are not supplied.
+- Submission deadline compliance.
+
+The source workbook's "Mat� leaves" label affects 15 analytical records.
+See source_label_audit.csv; the label was intentionally preserved.
+A conditional production estimate needs supplied harvested area and expected yield.
+For known area/yield the formula benchmark outperforms the Random Forest.

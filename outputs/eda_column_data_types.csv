@@ -1,0 +1,8 @@
+column_name,data_type
+area,object
+item,object
+year,int64
+area_harvested,float64
+yield,float64
+production,float64
+productivity_ratio,float64

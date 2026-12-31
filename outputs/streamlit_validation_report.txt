@@ -1,0 +1,108 @@
+Validation date: 04 December 2026
+
+APPLICATION DETAILS
+
+Application: Crop Production Dashboard
+Framework: Streamlit
+Data sources: Analytical CSV and MySQL
+Python version (local): 3.13
+Local application URL: http://localhost:8503
+
+ANALYTICAL DATASET
+
+Total records: 44,242
+Total columns: 7
+Geographical areas: 199
+Crop varieties: 157
+Year range: 2019–2023
+Total production: 47,538,047,576 tonnes
+Harvested area: 7,288,692,614 hectares
+Weighted yield: 6,522.16 kg/ha
+
+CODE QUALITY VALIDATION
+
+MyPy: PASS
+Black: PASS
+Flake8: PASS
+
+Validation environment: Google Colab
+
+UNIT AND REGRESSION TESTING
+
+Total tests: 128
+
+Google Colab:
+Passed: 128
+Failed: 0
+Execution time: 4.98 seconds
+
+VS Code:
+Passed: 128
+Failed: 0
+Execution time: 4.48 seconds
+
+Test pass rate: 100%
+Overall test status: PASS
+
+DASHBOARD FUNCTIONAL VALIDATION
+
+Application startup: PASS
+Analytical CSV loading: PASS
+MySQL integration (previous validation): PASS
+Dashboard navigation availability: PASS
+Summary metrics: PASS
+Yearly production chart: PASS
+Geographical area filter: PASS
+Crop filter: PASS
+Year range slider: PASS
+Combined filtering: PASS
+Reset all filters: PASS
+CSV export: PASS
+
+COMBINED FILTER VALIDATION
+
+Geographical area: India
+Crop: Rice
+Year range: 2019–2022
+
+Expected and observed results:
+Records: 4
+Production: 762,661,000 tonnes
+Harvested area: 183,542,000 hectares
+Weighted yield: 4,155.24 kg/ha
+
+Validation status: PASS
+
+RESET FILTER VALIDATION
+
+Geographical area selection: Cleared
+Crop selection: Cleared
+Year range: Restored to 2019–2023
+Total records: Restored to 44,242
+Dashboard metrics: Restored
+Production chart: Restored
+Data table: Restored
+
+Validation status: PASS
+
+LIMITATIONS AND OBSERVATIONS
+
+MyPy was executed in Google Colab because Windows Application Control blocked a required DLL locally.
+
+Fractional year labels appear in some charts. This is a cosmetic issue and does not affect calculations.
+
+All three VS Code Pylance import diagnostics were resolved after selecting Python 3.13 and reloading VS Code. No problems are currently detected in the workspace.
+
+Crop production predictions depend on supplied harvested area and expected yield.
+
+Environmental variables are unavailable in the source dataset.
+
+Unit test success does not guarantee the absence of every possible application defect.
+
+FINAL CONCLUSION
+
+All 128 unit and edge-case tests passed in both Google Colab and VS Code.
+
+The final manual regression checks confirmed successful application startup, combined filtering, year range selection, filter reset and dashboard restoration.
+
+Overall Streamlit validation status: PASS for the tested scope.

@@ -1,0 +1,189 @@
+CROP PRODUCTION PROJECT — REVISION VALIDATION
+29 December 2026
+
+Changes
+-------
+Reviewed all 29 Python files. Removed 235 duplicate/redundant comments and
+simplified 6 comments; kept useful docstrings and explanations.
+Applied Black-compatible formatting and narrow type annotations/casts
+(including handling the Streamlit slider's tuple return type). No calculation
+formula, feature, model, SQL query or dataset was redesigned.
+The comment-only step preserved the Python AST of all 29 files. The later
+formatting and typing adjustments were checked by the full test suite.
+Changed Python files (20):
+Data Cleaning and Processing/data_cleaning_processing.py
+Data Cleaning and Processing/data_cleaning_unittest.py
+Data Cleaning and Processing/dry_run_data_cleaning.py
+Data Visualization/data_visualization.py
+Data Visualization/data_visualization_dry_run.py
+Data Visualization/data_visualization_unittest.py
+Exploratory Data Analysis/dry_run_eda.py
+Exploratory Data Analysis/eda_unittest.py
+Machine Learning/model_building.py
+Machine Learning/model_dry_run.py
+Machine Learning/model_unittest.py
+Machine Learning/model_verification.py
+SQL/sql_dry_run.py
+SQL/sql_unittest.py
+Streamlit/streamlit_app.py
+check_mysql_integration.py
+test_mysql_integration_checker.py
+validate_analysis_data.py
+validate_mysql.py
+validate_visualization.py
+
+Fresh validation
+----------------
+........................................................................ [ 13%]
+........................................................................ [ 27%]
+........................................................................ [ 41%]
+.........................sssssss..ssssssssssssss..s.sssss.s............. [ 55%]
+sss.....sss............................................................. [ 69%]
+........................................................................ [ 83%]
+........................................................................ [ 97%]
+.............                                                            [100%]
+483 passed, 34 skipped in 10.50s
+
+Success: no issues found in 29 source files
+All done! ✨ 🍰 ✨
+29 files left unchanged.
+Flake8: no messages (PASS).
+.......                                                                  [100%]
+7 passed in 2.70s
+
+Model verification:
+Live MySQL verification skipped; pass --mysql after setup.
+
+Checking: Python syntax
+PASS: Python syntax
+
+Checking: Analytical dataset
+Analytical records: 44,242
+Geographical areas: 199
+PASS: Analytical dataset
+
+Checking: Required output files
+Available: model_results.csv
+Available: model_validation_results.csv
+Available: model_test_results.csv
+Available: model_predictions.csv
+Available: model_baseline_comparison.csv
+Available: model_audit.csv
+PASS: Required output files
+
+Checking: Model audit
+             check                                   value status
+     input_records                                   44242   PASS
+  training_records                                   26544   PASS
+validation_records                                    8849   PASS
+      test_records                                    8849   PASS
+    split_disjoint                                    True   PASS
+          features area, item, year, area_harvested, yield   PASS
+saved_model_reload                 random_forest_model.pkl   PASS
+PASS: Model audit
+
+Checking: Data split separation
+Training records: 26,544
+Validation records: 8,849
+Test records: 8,849
+PASS: Data split separation
+
+Checking: Feature selection
+Selected features: ['area', 'item', 'year', 'area_harvested', 'yield']
+PASS: Feature selection
+
+Checking: Three-model comparison
+       model_name  r2_score           mae          mse         rmse
+    Random Forest  0.987409  61620.603862 8.686277e+11 9.320020e+05
+    Decision Tree  0.985507  74273.357582 9.998222e+11 9.999111e+05
+Linear Regression  0.539105 983769.486580 3.179502e+13 5.638707e+06
+PASS: Three-model comparison
+
+Checking: Best model selection
+Selected model: Random Forest
+PASS: Best model selection
+
+Checking: Prediction records
+Prediction records: 8,849
+PASS: Prediction records
+
+Checking: Final test metrics
+   model_name  r2_score           mae          mse         rmse
+Random Forest  0.888979 115751.249314 2.225905e+13 4.717950e+06
+PASS: Final test metrics
+
+Checking: Mathematical baseline
+                             r2_score            mae           mse          rmse
+model_name                                                                      
+Random Forest                0.888979  115751.249314  2.225905e+13  4.717950e+06
+Production Formula Baseline  1.000000       5.703035  2.097958e+03  4.580347e+01
+PASS: Mathematical baseline
+
+Checking: Saved model reload
+Verified model: random_forest_model.pkl
+PASS: Saved model reload
+
+======================================================================
+FINAL MACHINE LEARNING VALIDATION SUMMARY
+======================================================================
+
+Python syntax: PASS
+Analytical dataset: PASS
+Required output files: PASS
+Model audit: PASS
+Data split separation: PASS
+Feature selection: PASS
+Three-model comparison: PASS
+Best model selection: PASS
+Prediction records: PASS
+Final test metrics: PASS
+Mathematical baseline: PASS
+Saved model reload: PASS
+
+======================================================================
+Total checks: 12
+Passed checks: 12
+Failed checks: 0
+Success percentage: 100.00%
+======================================================================
+ALL MACHINE LEARNING VERIFICATION CHECKS PASSED
+Completed: 2026-12-29 02:21:44
+
+Verification report: [project root]/outputs/model_verification_report.txt
+
+Dashboard AppTest:
+PASS: startup
+PASS: India/Rice/2019–2022 filters
+PASS: reset filters
+PASS: Overview
+PASS: Crop Analysis
+PASS: Geographical Analysis
+PASS: Trend Analysis
+PASS: Advanced Analytics
+PASS: Machine Learning
+PASS: Crop Prediction
+PASS: India/Rice: 100 ha, 3,000 kg/ha — prediction
+Formula: 300.00 t; regression: 301.73 t
+PASS: Reports
+PASS: Data Quality
+All nine pages executed without Streamlit exceptions or errors.
+Live MySQL and browser map rendering are separate manual checks.
+
+Browser check:
+PASS: Browser loaded Overview and 44,242 records
+PASS: Browser opened Machine Learning
+PASS: Browser displayed prediction
+Browser JS exceptions: []
+
+Streamlit HTTP health endpoint: ok.
+Overview filter and prediction interact correctly in CSV mode.
+The 34 skipped tests require a live MySQL server and credentials. The prior
+user screenshots showed consistency PASS, but live MySQL login, data comparison,
+Windows launch and interactive map rendering have not been freshly verified here.
+Run CHECK_MYSQL.bat and RUN_STREAMLIT.bat on the target computer.
+Earlier original validation reports are retained for historical reference.
+All bundled source data, analytical data, model files and numerical output
+files are byte-for-byte identical to the supplied commented ZIP.
+
+Current presentation: Presentation/Crop_Production_Project_26_Slide_Final.pptx.
+The original detailed presentation and reports are retained as reference.

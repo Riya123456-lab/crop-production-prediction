@@ -1,0 +1,12 @@
+check,count
+original_rows,224647
+missing_rows_removed,6519
+unsupported_element_or_unit_rows,43352
+invalid_numeric_rows_removed,0
+duplicate_measurements_removed,0
+conflicting_measurement_rows,0
+incomplete_crop_records_removed,37097
+zero_area_records_removed,138
+yield_discrepancies_flagged,423
+zero_production_records_retained,16
+final_rows,44842

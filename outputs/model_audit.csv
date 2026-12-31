@@ -1,0 +1,8 @@
+check,value,status
+input_records,44242,PASS
+training_records,26544,PASS
+validation_records,8849,PASS
+test_records,8849,PASS
+split_disjoint,True,PASS
+features,"area, item, year, area_harvested, yield",PASS
+saved_model_reload,random_forest_model.pkl,PASS

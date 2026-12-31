@@ -1,0 +1,163 @@
+Current portable project inventory
+.gitignore
+CHECK_MYSQL.bat
+Data Cleaning and Processing/data_cleaning_processing.py
+Data Cleaning and Processing/data_cleaning_unittest.py
+Data Cleaning and Processing/dry_run_data_cleaning.py
+Data Set/FAOSTAT_data.xlsx
+Data Visualization/data_visualization.py
+Data Visualization/data_visualization_dry_run.py
+Data Visualization/data_visualization_unittest.py
+Data Visualization/dry_run_output/dry_run_bar.png
+Data Visualization/dry_run_output/dry_run_boxplot.png
+Data Visualization/dry_run_output/dry_run_distribution.png
+Data Visualization/dry_run_output/dry_run_group_average.png
+Data Visualization/dry_run_output/dry_run_group_total.png
+Data Visualization/dry_run_output/dry_run_heatmap.png
+Data Visualization/dry_run_output/dry_run_line.png
+Data Visualization/dry_run_output/dry_run_outliers.png
+Data Visualization/dry_run_output/dry_run_relationship.png
+Data Visualization/dry_run_output/dry_run_scatter.png
+Data Visualization/dry_run_output/dry_run_yearly_trend.png
+Exploratory Data Analysis/dry_run_eda.py
+Exploratory Data Analysis/eda_unittest.py
+Exploratory Data Analysis/exploratory_data_analysis.py
+Google_Colab_Links.txt
+Machine Learning/model_building.py
+Machine Learning/model_dry_run.py
+Machine Learning/model_unittest.py
+Machine Learning/model_verification.py
+PROJECT_REQUIREMENTS_AUDIT.md
+Presentation/Crop_Production_Detailed_Technical_Presentation.pptx
+Presentation/Crop_Production_Project_Presentation.pptx
+Presentation/Crop_Production_Project_Report.pdf
+Project Report/Crop_Production_Project_Report.docx
+Project Report/Crop_Production_Project_Report.pdf
+RUN_STREAMLIT.bat
+Readme.md
+SQL/database_config.py
+SQL/dry_run_output/dry_run_result.csv
+SQL/setup_mysql.sql
+SQL/sql_dry_run.py
+SQL/sql_operations.py
+SQL/sql_unittest.py
+SQL/sql_verification.py
+START_HERE.md
+Streamlit/streamlit_app.py
+Streamlit/streamlit_unittest.py
+analysis_data.py
+analysis_data_unittest.py
+analytical_findings_summary.txt
+analytical_reports_list.txt
+archive/legacy_model_results.csv
+archive/original_model_verification_report.txt
+check_mysql_integration.py
+model_evaluation_summary.txt
+mypy.ini
+output_files_list.txt
+outputs/analysis_validation_report.txt
+outputs/analytical_crop_data.csv
+outputs/analytical_data_audit.csv
+outputs/china_overlap.txt
+outputs/cleaned_crop_data.csv
+outputs/cleaning_audit/cleaning_audit.csv
+outputs/cleaning_audit/conflicting_measurements.csv
+outputs/cleaning_audit/yield_discrepancies.csv
+outputs/eda_area_yield_relationship.csv
+outputs/eda_column_data_types.csv
+outputs/eda_correlation_table.csv
+outputs/eda_crop_distribution.csv
+outputs/eda_crop_growth_analysis.csv
+outputs/eda_crop_outliers_area_harvested.csv
+outputs/eda_crop_outliers_production.csv
+outputs/eda_crop_outliers_yield.csv
+outputs/eda_dataset_information.csv
+outputs/eda_expected_vs_observed.csv
+outputs/eda_low_crops_by_production.csv
+outputs/eda_min_max_mean_values.csv
+outputs/eda_missing_values.csv
+outputs/eda_percentage_growth_by_area.csv
+outputs/eda_percentage_growth_by_item.csv
+outputs/eda_production_outliers.csv
+outputs/eda_region_distribution.csv
+outputs/eda_summary_statistics.csv
+outputs/eda_top_crops_by_production.csv
+outputs/eda_top_productive_crops.csv
+outputs/eda_top_productive_regions.csv
+outputs/eda_top_regions_by_production.csv
+outputs/eda_weighted_yield_by_area.csv
+outputs/eda_weighted_yield_by_item.csv
+outputs/eda_weighted_yield_by_year.csv
+outputs/eda_yearly_production_trend.csv
+outputs/eda_yearly_yield_trend.csv
+outputs/eda_yield_discrepancies.csv
+outputs/eda_zero_production.csv
+outputs/environment_validation_report.txt
+outputs/fresh_project_validation.txt
+outputs/geographical_areas.txt
+outputs/model_audit.csv
+outputs/model_baseline_comparison.csv
+outputs/model_predictions.csv
+outputs/model_results.csv
+outputs/model_test_results.csv
+outputs/model_validation_results.csv
+outputs/model_verification_report.txt
+outputs/models/random_forest_model.pkl
+outputs/mysql_checker_offline_test_report.txt
+outputs/mysql_independent_verification.txt
+outputs/mysql_table_structure.txt
+outputs/mysql_validation_report.txt
+outputs/source_label_audit.csv
+outputs/sql_average_yield.csv
+outputs/sql_database_audit.csv
+outputs/sql_mypy_errors.txt
+outputs/sql_percentage_growth_by_area.csv
+outputs/sql_percentage_growth_by_item.csv
+outputs/sql_productive_crops.csv
+outputs/sql_productive_regions.csv
+outputs/sql_top_crops.csv
+outputs/sql_top_regions.csv
+outputs/sql_total_records.csv
+outputs/sql_weighted_yield_by_area.csv
+outputs/sql_weighted_yield_by_item.csv
+outputs/sql_weighted_yield_by_year.csv
+outputs/sql_yearly_production.csv
+outputs/sql_yield_discrepancies.csv
+outputs/sql_zero_production.csv
+outputs/streamlit_validation_report.txt
+outputs/visualization_mypy_errors.txt
+outputs/visualization_validation_report.txt
+outputs/visualizations/annual_production_growth.png
+outputs/visualizations/area_harvested_outliers_boxplot.png
+outputs/visualizations/area_harvested_vs_production.png
+outputs/visualizations/comparative_area_trends.png
+outputs/visualizations/comparative_crop_trends.png
+outputs/visualizations/correlation_heatmap.png
+outputs/visualizations/crop_distribution.png
+outputs/visualizations/geographical_distribution.png
+outputs/visualizations/geographical_mapping_audit.csv
+outputs/visualizations/production_outliers_boxplot.png
+outputs/visualizations/reported_vs_calculated_yield.png
+outputs/visualizations/top_crops_by_harvested_area.png
+outputs/visualizations/top_crops_by_production.png
+outputs/visualizations/top_productive_crops.png
+outputs/visualizations/top_regions_by_production.png
+outputs/visualizations/top_regions_by_weighted_yield.png
+outputs/visualizations/world_production_map.html
+outputs/visualizations/world_weighted_yield_map.html
+outputs/visualizations/yearly_harvested_area.png
+outputs/visualizations/yearly_production_trend.png
+outputs/visualizations/yearly_weighted_yield.png
+outputs/visualizations/yield_outliers_boxplot.png
+outputs/visualizations/yield_vs_production.png
+project_structure.txt
+pytest.ini
+requirements-dev.txt
+requirements.txt
+test_mysql_integration_checker.py
+validate_analysis_data.ps1
+validate_analysis_data.py
+validate_environment.py
+validate_mysql.py
+validate_visualization.py
+verify_dashboard.py

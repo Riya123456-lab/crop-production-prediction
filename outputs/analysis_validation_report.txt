@@ -1,0 +1,208 @@
+============================================================
+ANALYTICAL DATA MODULE VALIDATION
+============================================================
+Started: 2026-11-28 21:49:08
+
+1. INPUT FILE VERIFICATION
+PASS: File exists: cleaned_crop_data.csv
+PASS: File is not empty: cleaned_crop_data.csv
+PASS: File exists: analysis_data.py
+PASS: File is not empty: analysis_data.py
+PASS: File exists: analysis_data_unittest.py
+PASS: File is not empty: analysis_data_unittest.py
+
+2. PYTHON SYNTAX VALIDATION
+------------------------------------------------------------
+PASS: 2. PYTHON SYNTAX VALIDATION
+
+3. BLACK FORMATTING
+------------------------------------------------------------
+reformatted analysis_data.py
+reformatted analysis_data_unittest.py
+
+All done! ✨ 🍰 ✨
+2 files reformatted.
+PASS: 3. BLACK FORMATTING
+
+4. MYPY VALIDATION
+------------------------------------------------------------
+Success: no issues found in 2 source files
+PASS: 4. MYPY VALIDATION
+
+5. FLAKE8 VALIDATION
+------------------------------------------------------------
+PASS: 5. FLAKE8 VALIDATION
+
+6. UNIT AND EDGE-CASE TESTING
+------------------------------------------------------------
+============================= test session starts =============================
+platform win32 -- Python 3.13.17, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project
+plugins: platformdirs-4.14.9
+collecting ... collected 81 items
+
+analysis_data_unittest.py::test_valid_data PASSED                        [  1%]
+analysis_data_unittest.py::test_load_cleaned_data PASSED                 [  2%]
+analysis_data_unittest.py::test_missing_file PASSED                      [  3%]
+analysis_data_unittest.py::test_missing_column[area] PASSED              [  4%]
+analysis_data_unittest.py::test_missing_column[item] PASSED              [  6%]
+analysis_data_unittest.py::test_missing_column[year] PASSED              [  7%]
+analysis_data_unittest.py::test_missing_column[area_harvested] PASSED    [  8%]
+analysis_data_unittest.py::test_missing_column[yield] PASSED             [  9%]
+analysis_data_unittest.py::test_missing_column[production] PASSED        [ 11%]
+analysis_data_unittest.py::test_missing_column[productivity_ratio] PASSED [ 12%]
+analysis_data_unittest.py::test_empty_data PASSED                        [ 13%]
+analysis_data_unittest.py::test_missing_values PASSED                    [ 14%]
+analysis_data_unittest.py::test_blank_text[area] PASSED                  [ 16%]
+analysis_data_unittest.py::test_blank_text[item] PASSED                  [ 17%]
+analysis_data_unittest.py::test_duplicate_records PASSED                 [ 18%]
+analysis_data_unittest.py::test_infinite_values[inf] PASSED              [ 19%]
+analysis_data_unittest.py::test_infinite_values[-inf] PASSED             [ 20%]
+analysis_data_unittest.py::test_fractional_year PASSED                   [ 22%]
+analysis_data_unittest.py::test_nonpositive_year[0] PASSED               [ 23%]
+analysis_data_unittest.py::test_nonpositive_year[-2020] PASSED           [ 24%]
+analysis_data_unittest.py::test_invalid_harvested_area[0.0] PASSED       [ 25%]
+analysis_data_unittest.py::test_invalid_harvested_area[-100.0] PASSED    [ 27%]
+analysis_data_unittest.py::test_negative_measurement[yield] PASSED       [ 28%]
+analysis_data_unittest.py::test_negative_measurement[production] PASSED  [ 29%]
+analysis_data_unittest.py::test_negative_measurement[productivity_ratio] PASSED [ 30%]
+analysis_data_unittest.py::test_invalid_productivity_ratio PASSED        [ 32%]
+analysis_data_unittest.py::test_zero_production_retained PASSED          [ 33%]
+analysis_data_unittest.py::test_area_corrections[C te d'Ivoire-C\xf4te d'Ivoire] PASSED [ 34%]
+analysis_data_unittest.py::test_area_corrections[C\ufffdte d'Ivoire-C\xf4te d'Ivoire] PASSED [ 35%]
+analysis_data_unittest.py::test_area_corrections[T\ufffdrkiye-T\xfcrkiye] PASSED [ 37%]
+analysis_data_unittest.py::test_area_corrections[ India -India] PASSED   [ 38%]
+analysis_data_unittest.py::test_area_corrections[Malaysia-Malaysia] PASSED [ 39%]
+analysis_data_unittest.py::test_unresolved_encoding PASSED               [ 40%]
+analysis_data_unittest.py::test_original_data_preserved PASSED           [ 41%]
+analysis_data_unittest.py::test_duplicates_after_correction PASSED       [ 43%]
+analysis_data_unittest.py::test_no_china_aggregate PASSED                [ 44%]
+analysis_data_unittest.py::test_exact_china_overlap PASSED               [ 45%]
+analysis_data_unittest.py::test_china_overlap_within_tolerance PASSED    [ 46%]
+analysis_data_unittest.py::test_china_overlap_outside_tolerance PASSED   [ 48%]
+analysis_data_unittest.py::test_missing_china_components PASSED          [ 49%]
+analysis_data_unittest.py::test_unmatched_china_crop PASSED              [ 50%]
+analysis_data_unittest.py::test_unmatched_china_year PASSED              [ 51%]
+analysis_data_unittest.py::test_remove_china_aggregate PASSED            [ 53%]
+analysis_data_unittest.py::test_china_components_retained PASSED         [ 54%]
+analysis_data_unittest.py::test_production_after_exclusion PASSED        [ 55%]
+analysis_data_unittest.py::test_zero_china_production PASSED             [ 56%]
+analysis_data_unittest.py::test_prepare_analysis_data PASSED             [ 58%]
+analysis_data_unittest.py::test_load_analysis_data PASSED                [ 59%]
+analysis_data_unittest.py::test_area_codes[Bolivia (Plurinational State of)-BOL] PASSED [ 60%]
+analysis_data_unittest.py::test_area_codes[Brunei Darussalam-BRN] PASSED [ 61%]
+analysis_data_unittest.py::test_area_codes[China-CHN] PASSED             [ 62%]
+analysis_data_unittest.py::test_area_codes[China, mainland-CHN] PASSED   [ 64%]
+analysis_data_unittest.py::test_area_codes[China, Hong Kong SAR-HKG] PASSED [ 65%]
+analysis_data_unittest.py::test_area_codes[China, Macao SAR-MAC] PASSED  [ 66%]
+analysis_data_unittest.py::test_area_codes[China, Taiwan Province of-TWN] PASSED [ 67%]
+analysis_data_unittest.py::test_area_codes[C\xf4te d'Ivoire-CIV] PASSED  [ 69%]
+analysis_data_unittest.py::test_area_codes[Democratic People's Republic of Korea-PRK] PASSED [ 70%]
+analysis_data_unittest.py::test_area_codes[Democratic Republic of the Congo-COD] PASSED [ 71%]
+analysis_data_unittest.py::test_area_codes[Iran (Islamic Republic of)-IRN] PASSED [ 72%]
+analysis_data_unittest.py::test_area_codes[Lao People's Democratic Republic-LAO] PASSED [ 74%]
+analysis_data_unittest.py::test_area_codes[Micronesia (Federated States of)-FSM] PASSED [ 75%]
+analysis_data_unittest.py::test_area_codes[Netherlands (Kingdom of the)-NLD] PASSED [ 76%]
+analysis_data_unittest.py::test_area_codes[Palestine-PSE] PASSED         [ 77%]
+analysis_data_unittest.py::test_area_codes[Republic of Korea-KOR] PASSED [ 79%]
+analysis_data_unittest.py::test_area_codes[Republic of Moldova-MDA] PASSED [ 80%]
+analysis_data_unittest.py::test_area_codes[Russian Federation-RUS] PASSED [ 81%]
+analysis_data_unittest.py::test_area_codes[Syrian Arab Republic-SYR] PASSED [ 82%]
+analysis_data_unittest.py::test_area_codes[T\xfcrkiye-TUR] PASSED        [ 83%]
+analysis_data_unittest.py::test_area_codes[United Kingdom of Great Britain and Northern Ireland-GBR] PASSED [ 85%]
+analysis_data_unittest.py::test_area_codes[United Republic of Tanzania-TZA] PASSED [ 86%]
+analysis_data_unittest.py::test_area_codes[United States of America-USA] PASSED [ 87%]
+analysis_data_unittest.py::test_area_codes[Venezuela (Bolivarian Republic of)-VEN] PASSED [ 88%]
+analysis_data_unittest.py::test_area_codes[Viet Nam-VNM] PASSED          [ 90%]
+analysis_data_unittest.py::test_corrected_area_code PASSED               [ 91%]
+analysis_data_unittest.py::test_unknown_area_code PASSED                 [ 92%]
+analysis_data_unittest.py::test_create_audit PASSED                      [ 93%]
+analysis_data_unittest.py::test_audit_spelling_correction PASSED         [ 95%]
+analysis_data_unittest.py::test_audit_zero_production PASSED             [ 96%]
+analysis_data_unittest.py::test_save_outputs PASSED                      [ 97%]
+analysis_data_unittest.py::test_show_summary PASSED                      [ 98%]
+analysis_data_unittest.py::test_main PASSED                              [100%]
+
+============================= 81 passed in 0.93s ==============================
+PASS: 6. UNIT AND EDGE-CASE TESTING
+
+7. ACTUAL EXECUTION
+------------------------------------------------------------
+ANALYTICAL DATA PREPARATION
+============================================================
+                           metric  value
+                 original_records  44842
+      original_geographical_areas    200
+ china_aggregate_records_excluded    600
+     geographical_names_corrected    275
+               analytical_records  44242
+    analytical_geographical_areas    199
+               analytical_columns      7
+                   missing_values      0
+                duplicate_records      0
+remaining_china_aggregate_records      0
+          zero_production_records     16
+
+Generated files:
+C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\outputs\analytical_crop_data.csv
+C:\Users\User\Desktop\Backup\Desktop\Projects\crop_production_project\031026\Crop_Production_Project\outputs\analytical_data_audit.csv
+
+Original cleaned dataset preserved.
+Existing MySQL database unchanged.
+ALL ANALYTICAL DATA CHECKS PASSED
+PASS: 7. ACTUAL EXECUTION
+
+8. OUTPUT FILE VERIFICATION
+PASS: File exists: analytical_crop_data.csv
+PASS: File is not empty: analytical_crop_data.csv
+PASS: File exists: analytical_data_audit.csv
+PASS: File is not empty: analytical_data_audit.csv
+
+9. ANALYTICAL AUDIT VERIFICATION
+PASS: Correct audit columns
+PASS: No duplicate audit metrics
+PASS: Audit metric exists: original_records
+PASS: original_records: expected 44842, actual 44842
+PASS: Audit metric exists: original_geographical_areas
+PASS: original_geographical_areas: expected 200, actual 200
+PASS: Audit metric exists: china_aggregate_records_excluded
+PASS: china_aggregate_records_excluded: expected 600, actual 600
+PASS: Audit metric exists: geographical_names_corrected
+PASS: geographical_names_corrected: expected 275, actual 275
+PASS: Audit metric exists: analytical_records
+PASS: analytical_records: expected 44242, actual 44242
+PASS: Audit metric exists: analytical_geographical_areas
+PASS: analytical_geographical_areas: expected 199, actual 199
+PASS: Audit metric exists: analytical_columns
+PASS: analytical_columns: expected 7, actual 7
+PASS: Audit metric exists: missing_values
+PASS: missing_values: expected 0, actual 0
+PASS: Audit metric exists: duplicate_records
+PASS: duplicate_records: expected 0, actual 0
+PASS: Audit metric exists: remaining_china_aggregate_records
+PASS: remaining_china_aggregate_records: expected 0, actual 0
+PASS: Audit metric exists: zero_production_records
+PASS: zero_production_records: expected 16, actual 16
+
+10. INDEPENDENT CSV VERIFICATION
+PASS: Correct analytical columns
+PASS: 44,242 analytical records
+PASS: 199 geographical areas
+PASS: No missing values
+PASS: No duplicate records
+PASS: No duplicate geographical crop-year keys
+PASS: No China aggregate records
+PASS: All 16 zero-production records retained
+PASS: All harvested areas are positive
+PASS: All production values are nonnegative
+PASS: All yield values are nonnegative
+PASS: No unresolved geographical encoding errors
+
+11. ORIGINAL DATA PRESERVATION
+PASS: Original cleaned dataset unchanged
+
+============================================================
+ALL ANALYTICAL DATA VALIDATION CHECKS PASSED
+============================================================
+Completed: 2026-11-28 21:49:14

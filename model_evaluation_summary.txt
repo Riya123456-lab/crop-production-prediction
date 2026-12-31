@@ -1,0 +1,29 @@
+CURRENT MODEL EVALUATION SUMMARY
+Updated 26 December 2026
+
+=== model_validation_results.csv ===
+model_name,r2_score,mae,mse,rmse
+Random Forest,0.9874085221428738,61620.60386200605,868627677187.2974,932001.9727378786
+Decision Tree,0.9855067490045546,74273.35758164765,999822188460.6888,999911.0902778751
+Linear Regression,0.5391048786021712,983769.4865795267,31795017492738.11,5638707.076337457
+
+=== model_test_results.csv ===
+model_name,r2_score,mae,mse,rmse
+Random Forest,0.8889791815915012,115751.24931412782,22259049376943.848,4717949.700552545
+
+=== model_baseline_comparison.csv ===
+model_name,r2_score,mae,mse,rmse
+Random Forest,0.8889791815915012,115751.24931412782,22259049376943.848,4717949.700552545
+Production Formula Baseline,0.999999999989536,5.7030351339292205,2097.958237161024,45.80347407305503
+
+=== model_audit.csv ===
+check,value,status
+input_records,44242,PASS
+training_records,26544,PASS
+validation_records,8849,PASS
+test_records,8849,PASS
+split_disjoint,True,PASS
+features,"area, item, year, area_harvested, yield",PASS
+saved_model_reload,random_forest_model.pkl,PASS
+
+Fresh model verification passed 12/12 checks. All 8,849 held-out saved predictions reproduced. See outputs/fresh_project_validation.txt. Legacy model_results.csv retained under archive for reference only.

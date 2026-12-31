@@ -1,0 +1,263 @@
+﻿
+========== analytical_data_audit.csv ==========
+metric,value
+original_records,44842
+original_geographical_areas,200
+china_aggregate_records_excluded,600
+geographical_names_corrected,275
+analytical_records,44242
+analytical_geographical_areas,199
+analytical_columns,7
+missing_values,0
+duplicate_records,0
+remaining_china_aggregate_records,0
+zero_production_records,16
+
+========== eda_area_yield_relationship.csv ==========
+index,area_harvested,yield,production,productivity_ratio
+count,44242.0,44242.0,44242.0,44242.0
+mean,164746.00185344243,12574.146534966774,1074500.4198806563,12.573861033291895
+std,1344796.1827090667,26568.98224652844,12258996.47685926,26.63381125946224
+min,1.0,0.0,0.0,0.0
+25%,471.0,1858.3,2162.25,1.8577938524529471
+50%,3673.5,5882.55,21904.58,5.868433546018119
+75%,25515.5,14729.375,157605.25,14.730405664835489
+max,47832000.0,705196.7,782585836.0,705.1967213114754
+
+========== eda_correlation_table.csv ==========
+column_name,year,area_harvested,yield,production,productivity_ratio
+year,1.0,0.0015653693321059647,0.002882629067938025,0.00135880562261241,0.0028336241307584348
+area_harvested,0.0015653693321059647,1.0,-0.027905577938853503,0.5962940778132672,-0.02783633806752081
+yield,0.002882629067938025,-0.027905577938853503,1.0,0.05043813570600552,0.9997985063774614
+production,0.00135880562261241,0.5962940778132672,0.05043813570600552,1.0,0.05031630930190242
+productivity_ratio,0.0028336241307584348,-0.02783633806752081,0.9997985063774614,0.05031630930190242,1.0
+
+========== eda_crop_distribution.csv ==========
+item,record_count
+"Other vegetables, fresh n.e.c.",896
+Maize (corn),818
+Tomatoes,818
+Potatoes,771
+Cabbages,727
+"Other fruits, n.e.c.",700
+"Onions and shallots, dry (excluding dehydrated)",695
+Cucumbers and gherkins,658
+Carrots and turnips,640
+"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",632
+
+========== eda_crop_growth_analysis.csv ==========
+item,first_year_value,last_year_value,growth_value
+Maize (corn),1136920476.7,1241557811.35,104637334.64999986
+Sugar cane,1959245018.3,2025797462.42,66552444.120000124
+Rice,755487923.71,799999504.8299999,44511581.119999886
+Wheat,763271238.72,798975306.41,35704067.68999994
+Soya beans,336194001.47,371173609.28,34979607.80999994
+"Cassava, fresh",304679535.31,333681189.64,29001654.329999983
+Oil palm fruit,383006565.45000005,409151773.69,26145208.23999995
+Bananas,117342463.76,139277894.59,21935430.83
+Rape or colza seed,71828385.12,91876424.1,20048038.97999999
+Potatoes,365804927.31,383082607.37,17277680.060000002
+
+========== eda_dataset_information.csv ==========
+detail,value
+total_rows,44242
+total_columns,7
+total_areas,199
+total_items,157
+start_year,2019
+end_year,2023
+
+========== eda_low_crops_by_production.csv ==========
+item,production
+Jojoba seeds,723.88
+"Pyrethrum, dried flowers",34024.94
+"Vanilla, raw",36825.54
+Poppy seed,102340.06
+"Ramie, raw or retted",151891.37
+Chicory roots,153909.31
+Hempseed,188488.31
+"Agave fibres, raw, n.e.c.",200366.32
+"Peppermint, spearmint",246787.88
+Locust beans (carobs),262693.28
+
+========== eda_missing_values.csv ==========
+column_name,missing_values
+area,0
+item,0
+year,0
+area_harvested,0
+yield,0
+production,0
+productivity_ratio,0
+
+========== eda_region_distribution.csv ==========
+area,record_count
+"China, mainland",585
+Mexico,545
+Peru,465
+TÃ¼rkiye,463
+Morocco,455
+United States of America,441
+Kenya,423
+Iran (Islamic Republic of),410
+Ukraine,395
+Ecuador,395
+
+========== eda_summary_statistics.csv ==========
+index,year,area_harvested,yield,production,productivity_ratio
+count,44242.0,44242.0,44242.0,44242.0,44242.0
+mean,2021.0048144297275,164746.00185344243,12574.146534966774,1074500.4198806563,12.573861033291895
+std,1.413877674546222,1344796.1827090667,26568.98224652844,12258996.47685926,26.63381125946224
+min,2019.0,1.0,0.0,0.0,0.0
+25%,2020.0,471.0,1858.3,2162.25,1.8577938524529471
+50%,2021.0,3673.5,5882.55,21904.58,5.868433546018119
+75%,2022.0,25515.5,14729.375,157605.25,14.730405664835489
+max,2023.0,47832000.0,705196.7,782585836.0,705.1967213114754
+
+========== eda_top_crops_by_production.csv ==========
+item,production
+Sugar cane,9654307676.98
+Maize (corn),5900207347.36
+Rice,3910357758.01
+Wheat,3908417950.16
+Oil palm fruit,2005587189.75
+Potatoes,1864770423.83
+Soya beans,1789642303.3799999
+"Cassava, fresh",1595771801.07
+"Other vegetables, fresh n.e.c.",1453922271.76
+Sugar beet,1341344980.74
+
+========== eda_top_productive_crops.csv ==========
+item,productivity_ratio
+Cucumbers and gherkins,61.030500457466
+Tomatoes,60.546941406520844
+Sugar cane,58.181575430990165
+Sugar beet,49.48273252616305
+Eggplants (aubergines),35.63898308642813
+Watermelons,30.43733942598706
+"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",29.8316410553787
+Carrots and turnips,28.053983332598484
+Papayas,26.99572521755422
+Cabbages,26.69637557718826
+
+========== eda_top_productive_regions.csv ==========
+area,productivity_ratio
+Iceland,141.80916051344292
+Netherlands (Kingdom of the),67.32501585644707
+Belgium,58.66063945608714
+Guyana,49.88800979367674
+Bahrain,44.50377366887647
+Oman,42.95886250892751
+Ireland,42.23575770509135
+United Kingdom of Great Britain and Northern Ireland,40.35729528312268
+Kuwait,32.967120174952115
+Denmark,32.73524360162092
+
+========== eda_top_regions_by_production.csv ==========
+area,production
+"China, mainland",9088066896.03
+India,5968085769.56
+Brazil,5505432453.31
+United States of America,3516034181.21
+Indonesia,2116898786.21
+Russian Federation,1229384471.64
+Nigeria,1082555581.66
+Thailand,995355979.75
+Argentina,827391638.87
+Pakistan,795333649.35
+
+========== eda_weighted_yield_by_year.csv ==========
+year,production,area_harvested,weighted_productivity_t_ha,calculated_yield_kg_ha
+2019,9314131051.17,1416568223.0,6.575137645996737,6575.137645996737
+2020,9326083330.15,1445668905.0,6.4510506505983125,6451.050650598312
+2021,9499295872.960001,1467387551.0,6.473610782977128,6473.610782977128
+2022,9571905467.82,1472562579.0,6.500168892190761,6500.168892190761
+2023,9826631854.26,1486505356.0,6.610559332730719,6610.559332730719
+
+========== eda_yearly_production_trend.csv ==========
+year,production
+2019,9314131051.17
+2020,9326083330.15
+2021,9499295872.960001
+2022,9571905467.82
+2023,9826631854.26
+
+========== eda_yearly_yield_trend.csv ==========
+year,yield
+2019,12447.436307832217
+2020,12512.620719701255
+2021,12627.284655367232
+2022,12614.557867448153
+2023,12667.503702453298
+
+========== sql_database_audit.csv ==========
+check,status
+Database integrity,PASS
+Database rows and columns,PASS
+Database missing values,PASS
+Database duplicate keys,PASS
+Database matches analytical CSV,PASS
+sql_total_records.csv,PASS
+sql_top_crops.csv,PASS
+sql_top_regions.csv,PASS
+sql_productive_crops.csv,PASS
+sql_productive_regions.csv,PASS
+sql_average_yield.csv,PASS
+sql_yearly_production.csv,PASS
+sql_weighted_yield_by_year.csv,PASS
+EDA consistency: sql_weighted_yield_by_year.csv,PASS
+sql_weighted_yield_by_item.csv,PASS
+EDA consistency: sql_weighted_yield_by_item.csv,PASS
+sql_weighted_yield_by_area.csv,PASS
+EDA consistency: sql_weighted_yield_by_area.csv,PASS
+sql_percentage_growth_by_item.csv,PASS
+EDA consistency: sql_percentage_growth_by_item.csv,PASS
+sql_percentage_growth_by_area.csv,PASS
+EDA consistency: sql_percentage_growth_by_area.csv,PASS
+sql_yield_discrepancies.csv,PASS
+EDA consistency: sql_yield_discrepancies.csv,PASS
+sql_zero_production.csv,PASS
+EDA consistency: sql_zero_production.csv,PASS
+Analytical record count,PASS
+Geographical area count,PASS
+China aggregate exclusion,PASS
+Analytical zero production count,PASS
+Analytical source consistency,PASS
+Cleaning audit: final_rows,PASS
+Cleaning audit: zero_production_records_retained,PASS
+Cleaning audit: yield_discrepancies_flagged,PASS
+Expected analytical report files,PASS
+
+========== sql_total_records.csv ==========
+total_records
+44242
+
+========== sql_weighted_yield_by_year.csv ==========
+year,production,area_harvested,weighted_productivity_t_ha,calculated_yield_kg_ha
+2019,9314131051.169989,1416568223.0,6.575137645996729,6575.137645996728
+2020,9326083330.14999,1445668905.0,6.451050650598305,6451.050650598306
+2021,9499295872.96002,1467387551.0,6.473610782977142,6473.610782977141
+2022,9571905467.819973,1472562579.0,6.500168892190743,6500.168892190743
+2023,9826631854.259983,1486505356.0,6.610559332730707,6610.559332730707
+
+========== sql_yearly_production.csv ==========
+year,total_production
+2019,9314131051.169989
+2020,9326083330.14999
+2021,9499295872.96002
+2022,9571905467.819973
+2023,9826631854.259983
+
+========== cleaning_audit.csv ==========
+check,count
+original_rows,224647
+missing_rows_removed,6519
+unsupported_element_or_unit_rows,43352
+invalid_numeric_rows_removed,0
+duplicate_measurements_removed,0
+conflicting_measurement_rows,0
+incomplete_crop_records_removed,37097
+zero_area_records_removed,138
+yield_discrepancies_flagged,423
+zero_production_records_retained,16
+final_rows,44842

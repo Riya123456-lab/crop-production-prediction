@@ -1,0 +1,12 @@
+metric,value
+original_records,44842
+original_geographical_areas,200
+china_aggregate_records_excluded,600
+geographical_names_corrected,275
+analytical_records,44242
+analytical_geographical_areas,199
+analytical_columns,7
+missing_values,0
+duplicate_records,0
+remaining_china_aggregate_records,0
+zero_production_records,16

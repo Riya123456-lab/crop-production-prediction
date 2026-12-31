@@ -1,0 +1,36 @@
+check,status
+Database integrity,PASS
+Database rows and columns,PASS
+Database missing values,PASS
+Database duplicate keys,PASS
+Database matches analytical CSV,PASS
+sql_total_records.csv,PASS
+sql_top_crops.csv,PASS
+sql_top_regions.csv,PASS
+sql_productive_crops.csv,PASS
+sql_productive_regions.csv,PASS
+sql_average_yield.csv,PASS
+sql_yearly_production.csv,PASS
+sql_weighted_yield_by_year.csv,PASS
+EDA consistency: sql_weighted_yield_by_year.csv,PASS
+sql_weighted_yield_by_item.csv,PASS
+EDA consistency: sql_weighted_yield_by_item.csv,PASS
+sql_weighted_yield_by_area.csv,PASS
+EDA consistency: sql_weighted_yield_by_area.csv,PASS
+sql_percentage_growth_by_item.csv,PASS
+EDA consistency: sql_percentage_growth_by_item.csv,PASS
+sql_percentage_growth_by_area.csv,PASS
+EDA consistency: sql_percentage_growth_by_area.csv,PASS
+sql_yield_discrepancies.csv,PASS
+EDA consistency: sql_yield_discrepancies.csv,PASS
+sql_zero_production.csv,PASS
+EDA consistency: sql_zero_production.csv,PASS
+Analytical record count,PASS
+Geographical area count,PASS
+China aggregate exclusion,PASS
+Analytical zero production count,PASS
+Analytical source consistency,PASS
+Cleaning audit: final_rows,PASS
+Cleaning audit: zero_production_records_retained,PASS
+Cleaning audit: yield_discrepancies_flagged,PASS
+Expected analytical report files,PASS
